@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <link rel="icon" href="/yora.svg"><title>Kelola Yora</title>
+  <link rel="stylesheet" href="/admin.css" />
+  <b>YORA FRESH FOOD</b>
+  <h1>Kelola katalog</h1>
+  <main>
+    <label>Produk sumber<select id="prod"></select></label>
+    <label>Varian<select id="variant"></select></label>
+    <form>
+      <label
+        >Harga retail (Rp)<input type="number" required min="0" id="price"
+      /></label>
+      <label><input type="checkbox" id="stock" /> Tersedia</label>
+      <button>Simpan harga dan stok</button>
+    </form>
+    <hr />
+    <label
+      >Gunakan foto untuk<select id="scope">
+        <option>Seluruh produk</option>
+        <option>Varian terpilih</option>
+      </select></label
+    >
+    <img alt="" />
+    <label
+      >Foto asli (JPEG, PNG, WebP hingga 15 MB)<input
+        type="file"
+        accept="image/jpeg,image/png,image/webp"
+        id="file"
+    /></label>
+    <button id="save">Simpan foto</button>
+    <output role="status"></output>
+  </main>
+  <p>
+    Data disimpan di SQLite lokal. Jalankan <code>npm run build</code> untuk
+    memperbarui situs statis.
+  </p>
+  <script type="module" src="/admin.js"></script>
+</html>

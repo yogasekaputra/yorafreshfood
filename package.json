@@ -6,9 +6,14 @@
     "doc": "docs"
   },
   "scripts": {
-    "dev": "astro",
-    "build": "astro build",
-    "preview": "astro preview"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && tsx scripts/prerender.tsx",
+    "preview": "vite preview",
+    "predev": "node scripts/database.mjs",
+    "prebuild": "node scripts/database.mjs",
+    "db": "node scripts/database.mjs",
+    "admin": "node scripts/admin.mjs",
+    "test": "npm run build && node scripts/check.mjs"
   },
   "repository": {
     "type": "git",
@@ -25,6 +30,20 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
-    "astro": "^5.18.2"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   }
 }

@@ -2,3 +2,7 @@ node_modules/
 dist/
 .astro/
 *.xlsx
+
+storage/*.sqlite*
+public/media/
+src/db.generated.json
