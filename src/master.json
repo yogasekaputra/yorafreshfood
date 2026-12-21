@@ -1,0 +1,1406 @@
+[
+  {
+    "id": 45014869815,
+    "title": "Nila Fillet Marinasi",
+    "original": "Ikan Nila Fillet Marinasi Premium",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 267823988295,
+        "label": "Standar",
+        "price": 56900,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 43856736194,
+    "title": "Salmon Portion 1 kg",
+    "original": "SALMON PORTION / FILLET 1KG PREMIUM",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 262174526772,
+        "label": "1000 gr",
+        "price": 300000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 42313479597,
+    "title": "Udang Api-api 1 kg",
+    "original": "UDANG API-API FRESH FROZEN 1KG PREMIUM INSTAN",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 118729252981,
+        "label": "Standar",
+        "price": 100000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29978044232,
+    "title": "Udang Vaname 90–100",
+    "original": "UDANG VANAME SIZE 90-100 FRESH FROZEN SEGAR PREMIUM SIAP MASAK TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 177001963713,
+        "label": "500 gr",
+        "price": 55900,
+        "available": true
+      },
+      {
+        "id": 177001963714,
+        "label": "1 kg",
+        "price": 109900,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 29928039329,
+    "title": "Cumi Besar",
+    "original": "CUMI BESAR 1KG FRESH FROZEN PREMIUM SIAP MASAK TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 29591202926,
+        "label": "500 gr,8-10/kg",
+        "price": 80000,
+        "available": false
+      },
+      {
+        "id": 29591202927,
+        "label": "500 gr,10-14/kg",
+        "price": 90000,
+        "available": false
+      },
+      {
+        "id": 29591202928,
+        "label": "1 kg,8-10/kg",
+        "price": 160000,
+        "available": false
+      },
+      {
+        "id": 29591202925,
+        "label": "1 kg,10-14/kg",
+        "price": 180000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29778046554,
+    "title": "Kakap Merah",
+    "original": "IKAN KAKAP MERAH INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 185836395471,
+        "label": "SEDANG (3 - 5)",
+        "price": 85000,
+        "available": false
+      },
+      {
+        "id": 185836395472,
+        "label": "BESAR (2 - 3)",
+        "price": 90000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29735078348,
+    "title": "Kerang Bambu 1 kg",
+    "original": "KERANG BAMBU SEGAR 1 KG",
+    "category": "Kerang & kepiting",
+    "private": false,
+    "variants": [
+      {
+        "id": 206040299591,
+        "label": "Standar",
+        "price": 50000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29529025788,
+    "title": "Teri Nasi Basah",
+    "original": "TERI NASI BASAH TAWAR 250GR MPASI",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 295287838393,
+        "label": "Standar",
+        "price": 25000,
+        "available": false
+      },
+      {
+        "id": 295287838394,
+        "label": "Premium",
+        "price": 25900,
+        "available": false
+      },
+      {
+        "id": 300953995117,
+        "label": "ASIN Premium",
+        "price": 30000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29528806485,
+    "title": "Nila Bersih",
+    "original": "IKAN NILA MERAH SUDAH DIBERSIHKAN 1KG ISI 5-6 FRESH FROZEN PREMIUM INSTAN",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 336341826617,
+        "label": "Hitam",
+        "price": 24900,
+        "available": false
+      },
+      {
+        "id": 336341826616,
+        "label": "Merah",
+        "price": 24900,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 29440061849,
+    "title": "Udang Vaname Super Jumbo",
+    "original": "UDANG VANAME SUPER JUMBO SIZE 25-30 EKOR 1KG | FRESH FROZEN INSTAN PREMIUM INSTAN TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 188648947259,
+        "label": "500 gr",
+        "price": 150000,
+        "available": true
+      },
+      {
+        "id": 188648947260,
+        "label": "1 kg",
+        "price": 200000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 29178046368,
+    "title": "Chuka Idako 250 g",
+    "original": "CHUKA IDAKO 250 GRAM PREMIUM INSTAN TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 168747353653,
+        "label": "Standar",
+        "price": 60000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 29078044417,
+    "title": "Udang Vaname 60–80",
+    "original": "UDANG VANAME SIZE 60-80 1KG FRESH FROZEN PREMIUM SIAP MASAK TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 252769443136,
+        "label": "500 gr",
+        "price": 65000,
+        "available": true
+      },
+      {
+        "id": 252769443137,
+        "label": "1 kg",
+        "price": 130000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 29077102987,
+    "title": "Baby Gurita",
+    "original": "BABY GURITA INSTAN PREMIUM TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 227408138876,
+        "label": "500Gr",
+        "price": 55000,
+        "available": false
+      },
+      {
+        "id": 227408138877,
+        "label": "1Kg",
+        "price": 95000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28987603803,
+    "title": "Aneka Potongan Ayam",
+    "original": "AYAM FILLET DADA | FILLET PAHA TANPA KULIT | SAYAP WINGS | PAHA BAWAH DRUMSTICK FRESH FROZEN INSTAN",
+    "category": "Ayam & sapi",
+    "private": false,
+    "variants": [
+      {
+        "id": 300387661861,
+        "label": "Paha Bawah",
+        "price": 72500,
+        "available": true
+      },
+      {
+        "id": 300387661862,
+        "label": "Fillet Dada",
+        "price": 75000,
+        "available": true
+      },
+      {
+        "id": 300387661863,
+        "label": "Fillet Paha",
+        "price": 75000,
+        "available": true
+      },
+      {
+        "id": 290758260954,
+        "label": "Ayam potong",
+        "price": 40000,
+        "available": false
+      },
+      {
+        "id": 300387661860,
+        "label": "Sayap",
+        "price": 60000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28928034892,
+    "title": "Selar Ekor Kuning",
+    "original": "IKAN SELAR EKOR KUNING KECIL INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 109493530024,
+        "label": "500 gr",
+        "price": 23000,
+        "available": false
+      },
+      {
+        "id": 109493530025,
+        "label": "1 kg",
+        "price": 40000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28877103543,
+    "title": "Tuna Fillet Portion",
+    "original": "TUNA FILLET PORTION KUALITAS EXPORT 250 GRAM INSTAN PREMIUM TERMURAH hi",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 237805261723,
+        "label": "Saku",
+        "price": 39900,
+        "available": true
+      },
+      {
+        "id": 237805261722,
+        "label": "Round/bulat",
+        "price": 50000,
+        "available": false
+      },
+      {
+        "id": 237805261724,
+        "label": "Tetelan",
+        "price": 50000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28828046720,
+    "title": "Cumi Kecil",
+    "original": "CUMI KECIL SEGAR PREMIUM SIAP MASAK TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 257769393961,
+        "label": "500 Gr",
+        "price": 60000,
+        "available": false
+      },
+      {
+        "id": 257769393962,
+        "label": "1 Kg",
+        "price": 120000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28787112805,
+    "title": "Aneka Daging Sapi",
+    "original": "DAGING SAPI SLICE SHORTPLATE | GILING| MELTIQUE SAIKORO | MELTIQUE TANDERLOIN",
+    "category": "Ayam & sapi",
+    "private": false,
+    "variants": [
+      {
+        "id": 208538754543,
+        "label": "Shortplate Yoshinoya",
+        "price": 100000,
+        "available": true
+      },
+      {
+        "id": 208538754542,
+        "label": "Shortplate Teriyaki",
+        "price": 125000,
+        "available": true
+      },
+      {
+        "id": 440482319030,
+        "label": "Giling 250gr",
+        "price": 32000,
+        "available": false
+      },
+      {
+        "id": 440482319029,
+        "label": "Yoshinoya 500gr",
+        "price": 68900,
+        "available": false
+      },
+      {
+        "id": 208538754538,
+        "label": "Giling standar",
+        "price": 85000,
+        "available": false
+      },
+      {
+        "id": 440482319028,
+        "label": "Teriyaki 500gr",
+        "price": 85900,
+        "available": false
+      },
+      {
+        "id": 208538754544,
+        "label": "Giling low fat",
+        "price": 95000,
+        "available": false
+      },
+      {
+        "id": 208538754540,
+        "label": "Melt Saikoro Standar",
+        "price": 120000,
+        "available": false
+      },
+      {
+        "id": 208538754541,
+        "label": "Melt Saikoro Special",
+        "price": 145000,
+        "available": false
+      },
+      {
+        "id": 208538754539,
+        "label": "Meltique Tanderloin",
+        "price": 165000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28778038847,
+    "title": "Salmon Belly Scrap 250 g",
+    "original": "SALMON BELLY SCRAP 250 GRAM / TETELAN SALMON INSTAN PREMIUM TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 252769233384,
+        "label": "Standar",
+        "price": 50000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 28578044091,
+    "title": "Cumi Semi Jumbo",
+    "original": "CUMI SEMI JUMBO ISI 3 - 5 | INSTAN PREMIUM TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 208264713874,
+        "label": "500 Gr",
+        "price": 80000,
+        "available": false
+      },
+      {
+        "id": 208264713875,
+        "label": "1 Kg",
+        "price": 160000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28578034998,
+    "title": "Bawal Hitam",
+    "original": "IKAN BAWAL HITAM BESAR SIZE 2-3 1KG INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 247769296773,
+        "label": "Standar",
+        "price": 80000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28524888424,
+    "title": "Udang Laut",
+    "original": "UDANG SEGAR PREMIUM SIAP MASAK TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 242568515304,
+        "label": "Udang Sedang 500gr",
+        "price": 55000,
+        "available": true
+      },
+      {
+        "id": 242568515308,
+        "label": "Udang Kecil 500gr",
+        "price": 55000,
+        "available": true
+      },
+      {
+        "id": 242568515306,
+        "label": "Udang Besar 500gr",
+        "price": 60000,
+        "available": true
+      },
+      {
+        "id": 242568515301,
+        "label": "Udang Kecil 1Kg",
+        "price": 90000,
+        "available": true
+      },
+      {
+        "id": 242568515305,
+        "label": "Udang Sedang 1KG",
+        "price": 100000,
+        "available": true
+      },
+      {
+        "id": 242568515307,
+        "label": "Udang Besar 1Kg",
+        "price": 110000,
+        "available": true
+      },
+      {
+        "id": 242568515302,
+        "label": "Udang Jumbo 500gr",
+        "price": 70000,
+        "available": false
+      },
+      {
+        "id": 242568515303,
+        "label": "Udang Jumbo 1 KG",
+        "price": 120000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28180465429,
+    "title": "Udang Vaname Jumbo",
+    "original": "UDANG VANAME JUMBO SIZE 30-40 1KG FRESH FROZEN PREMIUM INSTAN TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 99868895018,
+        "label": "500 gr,Super Jumbo (25-30)",
+        "price": 79900,
+        "available": true
+      },
+      {
+        "id": 99868895017,
+        "label": "500 gr,Jumbo (30-40)",
+        "price": 125000,
+        "available": true
+      },
+      {
+        "id": 99868895020,
+        "label": "1 kg,Super Jumbo (25-30)",
+        "price": 157900,
+        "available": true
+      },
+      {
+        "id": 99868895019,
+        "label": "1 kg,Jumbo (30-40)",
+        "price": 250000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 28178043842,
+    "title": "Kepala Kakap Merah",
+    "original": "KEPALA IKAN KAKAP MERAH INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 233874407701,
+        "label": "Standar",
+        "price": 45000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 28130125532,
+    "title": "Ice Gel Thermafreeze",
+    "original": "THERMAFREEZE ICE GEL / ICE GEL COOL PACK EXTRA",
+    "category": "Pelengkap",
+    "private": false,
+    "variants": [
+      {
+        "id": 205897864391,
+        "label": "Standar",
+        "price": 1000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 28128050386,
+    "title": "Sotong Balakutak",
+    "original": "CUMI SOTONG BALAKUTAK INSTAN PREMIUM TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 227446727823,
+        "label": "500 Gr",
+        "price": 60000,
+        "available": false
+      },
+      {
+        "id": 227446727824,
+        "label": "1 Kg",
+        "price": 120000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 27978044411,
+    "title": "Udang Vaname Aneka Ukuran",
+    "original": "UDANG VANAME BESAR SIZE 50-60 1KG FRESH FROZEN PREMIUM INSTANT SIAP MASAK TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 280369474646,
+        "label": "500 gr,90-100 (Kecil)",
+        "price": 71500,
+        "available": true
+      },
+      {
+        "id": 280369474645,
+        "label": "500 gr,60-80 (Sedang)",
+        "price": 76500,
+        "available": true
+      },
+      {
+        "id": 280369474644,
+        "label": "500 gr,50-60 (Besar)",
+        "price": 82500,
+        "available": true
+      },
+      {
+        "id": 280369474643,
+        "label": "500 gr,40-50 (Semi Jumbo)",
+        "price": 90000,
+        "available": true
+      },
+      {
+        "id": 280369474638,
+        "label": "500 gr,30-40 (Jumbo)",
+        "price": 102500,
+        "available": true
+      },
+      {
+        "id": 280369474640,
+        "label": "1 kg,90-100 (Kecil)",
+        "price": 135000,
+        "available": true
+      },
+      {
+        "id": 280369474639,
+        "label": "1 kg,60-80 (Sedang)",
+        "price": 147000,
+        "available": true
+      },
+      {
+        "id": 280369474642,
+        "label": "1 kg,50-60 (Besar)",
+        "price": 157500,
+        "available": true
+      },
+      {
+        "id": 280369474641,
+        "label": "1 kg,40-50 (Semi Jumbo)",
+        "price": 172500,
+        "available": true
+      },
+      {
+        "id": 280369474647,
+        "label": "1 kg,30-40 (Jumbo)",
+        "price": 192500,
+        "available": true
+      },
+      {
+        "id": 138392022075,
+        "label": "500 gr,25-30 (Super Jumbo)",
+        "price": 69900,
+        "available": false
+      },
+      {
+        "id": 138392022074,
+        "label": "1 kg,25-30 (Super Jumbo)",
+        "price": 134500,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 27928043623,
+    "title": "Kembung Banjar",
+    "original": "IKAN KEMBUNG BANJAR 500GR SUPER FRESH FROZEN INSTAN",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 446520564199,
+        "label": "Frozen KJP,1kg",
+        "price": 35900,
+        "available": true
+      },
+      {
+        "id": 196421521091,
+        "label": "SEDANG (3 - 5),380-450gr",
+        "price": 30900,
+        "available": false
+      },
+      {
+        "id": 196421521092,
+        "label": "SEDANG (3 - 5),450-550gr",
+        "price": 33900,
+        "available": false
+      },
+      {
+        "id": 446520564196,
+        "label": "SEDANG (3 - 5),1kg",
+        "price": 61500,
+        "available": false
+      },
+      {
+        "id": 446520564197,
+        "label": "Frozen KJP,380-450gr",
+        "price": 90000,
+        "available": false
+      },
+      {
+        "id": 446520564198,
+        "label": "Frozen KJP,450-550gr",
+        "price": 90000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 27877979817,
+    "title": "Salmon Fillet & Potongan",
+    "original": "SALMON FILLET PORTION 100 GRAM PREMIUM INSTAN TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 281458334735,
+        "label": "Rahang 250gr",
+        "price": 14900,
+        "available": true
+      },
+      {
+        "id": 218690274228,
+        "label": "Kepala sebelah",
+        "price": 20000,
+        "available": true
+      },
+      {
+        "id": 218690274225,
+        "label": "Portion 100gr",
+        "price": 35000,
+        "available": true
+      },
+      {
+        "id": 218690274230,
+        "label": "Kulit 250gr",
+        "price": 50000,
+        "available": true
+      },
+      {
+        "id": 218690274227,
+        "label": "Scrap 250gr",
+        "price": 50000,
+        "available": true
+      },
+      {
+        "id": 281458334736,
+        "label": "Cube 250gr",
+        "price": 80000,
+        "available": true
+      },
+      {
+        "id": 218690274226,
+        "label": "Cube 100gr",
+        "price": 25900,
+        "available": false
+      },
+      {
+        "id": 218690274229,
+        "label": "Kepala utuh",
+        "price": 40000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 27734366860,
+    "title": "Lele Bumbu Kuning",
+    "original": "IKAN LELE FILLET BUMBU KUNING MURAH ENAK",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 341276939521,
+        "label": "Tanpa Kepala isi 4",
+        "price": 28900,
+        "available": true
+      },
+      {
+        "id": 198454054790,
+        "label": "Fillet Marinasi",
+        "price": 43900,
+        "available": true
+      },
+      {
+        "id": 341276939522,
+        "label": "Fillet Polos",
+        "price": 42900,
+        "available": false
+      },
+      {
+        "id": 198454054789,
+        "label": "Tanpa Kepala isi 8",
+        "price": 47900,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 27680339975,
+    "title": "Shishamo",
+    "original": "SHISHAMO FISH / IKAN CAPELIN TELUR PREMIUM",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 147746486078,
+        "label": "Standar",
+        "price": 55000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 27636835799,
+    "title": "Bakso Sapi",
+    "original": "BAKSO DAGING HALUS & URAT TANPA PENGAWET | HOMEMADE | MPASI | PREMIUM",
+    "category": "Ayam & sapi",
+    "private": false,
+    "variants": [
+      {
+        "id": 243444438099,
+        "label": "Halus",
+        "price": 40000,
+        "available": false
+      },
+      {
+        "id": 243444438100,
+        "label": "Urat",
+        "price": 50000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26977098729,
+    "title": "Aneka Potongan Salmon",
+    "original": "SALMON PORTION | BELLY SCRAP | RAHANG SALMON | KEPALA SALMON | SALMON SKIN | INSTAN PREMIUM TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 223837103591,
+        "label": "RAHANG SALMON 250GR",
+        "price": 23000,
+        "available": true
+      },
+      {
+        "id": 223837103593,
+        "label": "SALMON HEAD",
+        "price": 23000,
+        "available": true
+      },
+      {
+        "id": 223837103590,
+        "label": "SALMON PORTION 100GR",
+        "price": 37000,
+        "available": true
+      },
+      {
+        "id": 223837103592,
+        "label": "BELLY SCRAP 250GR",
+        "price": 40000,
+        "available": true
+      },
+      {
+        "id": 223837103589,
+        "label": "SALMON SKIN 250GR",
+        "price": 50000,
+        "available": true
+      },
+      {
+        "id": 247703682821,
+        "label": "SALMON CUBE 250 GR",
+        "price": 80000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 26885375482,
+    "title": "Teri Nasi Tawar",
+    "original": "TERI NASI TAWAR BASAH 1KG PREMIUM | MPASI | FRESH FROZEN",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 258702366438,
+        "label": "Asin,250 gr",
+        "price": 40000,
+        "available": false
+      },
+      {
+        "id": 258702366435,
+        "label": "Tawar,250 gr",
+        "price": 40000,
+        "available": false
+      },
+      {
+        "id": 258702366439,
+        "label": "Asin,500 gr",
+        "price": 60000,
+        "available": false
+      },
+      {
+        "id": 258702366436,
+        "label": "Tawar,500 gr",
+        "price": 60000,
+        "available": false
+      },
+      {
+        "id": 258702366437,
+        "label": "Tawar,1 kg",
+        "price": 120000,
+        "available": false
+      },
+      {
+        "id": 258702366440,
+        "label": "Asin,1 kg",
+        "price": 120000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26828050145,
+    "title": "Kepiting Hijau Hidup",
+    "original": "KEPITING HIJAU HIDUP INSTAN PREMIUM TERMURAH",
+    "category": "Kerang & kepiting",
+    "private": false,
+    "variants": [
+      {
+        "id": 252770240860,
+        "label": "NON-TELUR",
+        "price": 200000,
+        "available": false
+      },
+      {
+        "id": 252770240859,
+        "label": "TELUR",
+        "price": 250000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26828039596,
+    "title": "Udang Vaname Semi Jumbo",
+    "original": "UDANG VANAME SEMI JUMBO SIZE 40-50 1KG FRESH FROZEN PREMIUM TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 177001964175,
+        "label": "500 gr",
+        "price": 80000,
+        "available": true
+      },
+      {
+        "id": 177001964176,
+        "label": "1 kg",
+        "price": 160000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 26728877848,
+    "title": "Belut Sawah Fillet",
+    "original": "BELUT SAWAH FILLET BERSIH 350 GRAM PREMIUM INSTAN TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 242828925054,
+        "label": "Standar",
+        "price": 45000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26585085811,
+    "title": "Telur Kakap",
+    "original": "TELUR IKAN KAKAP 1 KG",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 198475032280,
+        "label": "Standar",
+        "price": 65000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26578050228,
+    "title": "Rahang Salmon 250 g",
+    "original": "RAHANG SALMON 250 GRAM INSTAN PREMIUM TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 205836090626,
+        "label": "Standar",
+        "price": 25000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 26489451928,
+    "title": "Teri Nasi Asin",
+    "original": "TERI NASI ASIN PREMIUM FRESH FROZEN INSTAN",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 285953940109,
+        "label": "250 gr",
+        "price": 40000,
+        "available": false
+      },
+      {
+        "id": 285953940110,
+        "label": "500 gr",
+        "price": 60000,
+        "available": false
+      },
+      {
+        "id": 285953940111,
+        "label": "1 kg",
+        "price": 120000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26378034921,
+    "title": "Dori Fillet",
+    "original": "IKAN DORI FILLET INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 198264669441,
+        "label": "Standar",
+        "price": 54900,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 26224888766,
+    "title": "Aneka Cumi",
+    "original": "CUMI SEGAR PREMIUM SIAP MASAK TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 185760071320,
+        "label": "Cumi Kecil 500gr",
+        "price": 50000,
+        "available": true
+      },
+      {
+        "id": 185760071315,
+        "label": "Cumi Balakutak 500gr",
+        "price": 55000,
+        "available": true
+      },
+      {
+        "id": 185760071317,
+        "label": "Cumi Sedang 500gr",
+        "price": 65000,
+        "available": true
+      },
+      {
+        "id": 185760071319,
+        "label": "Cumi Besar 500gr",
+        "price": 70000,
+        "available": true
+      },
+      {
+        "id": 185760071316,
+        "label": "Cumi Balakutak 1Kg",
+        "price": 85000,
+        "available": true
+      },
+      {
+        "id": 185760071314,
+        "label": "Cumi Kecil 1Kg",
+        "price": 90000,
+        "available": true
+      },
+      {
+        "id": 185760071321,
+        "label": "Cumi Sedang 1Kg",
+        "price": 120000,
+        "available": true
+      },
+      {
+        "id": 185760071323,
+        "label": "Cumi Besar 1 Kg",
+        "price": 130000,
+        "available": true
+      },
+      {
+        "id": 185760071322,
+        "label": "Cumi Jumbo 1Kg",
+        "price": 100000,
+        "available": false
+      },
+      {
+        "id": 185760071318,
+        "label": "Cumi Jumbo 500gr",
+        "price": 100000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 25792071576,
+    "title": "Salmon Cube 250 g",
+    "original": "SALMON FILLET CUBE 250 GRAM INSTAN PREMIUM TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 252764923159,
+        "label": "Standar",
+        "price": 80000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 25492100600,
+    "title": "Kulit Salmon 250 g",
+    "original": "SALMON SKIN 250 GRAM PREMIUM INSTAN TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 247769218055,
+        "label": "Standar",
+        "price": 50000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 25341759051,
+    "title": "Udang Vaname",
+    "original": "UDANG VANAME FRESH FROZEN JUMBO | BESAR | SEDANG | KECIL | KUPAS | INSTAN PREMIUM SEGAR TERMURAH",
+    "category": "Udang",
+    "private": false,
+    "variants": [
+      {
+        "id": 129250413157,
+        "label": "Kecil 500gr",
+        "price": 60000,
+        "available": true
+      },
+      {
+        "id": 129250413155,
+        "label": "Sedang 500gr",
+        "price": 70000,
+        "available": true
+      },
+      {
+        "id": 129250413159,
+        "label": "Semi Jumbo 500gr",
+        "price": 80000,
+        "available": true
+      },
+      {
+        "id": 129250413153,
+        "label": "Besar 500gr",
+        "price": 80000,
+        "available": true
+      },
+      {
+        "id": 129250413158,
+        "label": "Kecil 1Kg",
+        "price": 100000,
+        "available": true
+      },
+      {
+        "id": 129250413154,
+        "label": "Besar 1Kg",
+        "price": 120000,
+        "available": true
+      },
+      {
+        "id": 129250413156,
+        "label": "Sedang 1KG",
+        "price": 130000,
+        "available": true
+      },
+      {
+        "id": 129250413160,
+        "label": "Semi Jumbo 1 KG",
+        "price": 150000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": 25197672660,
+    "title": "Kakap Putih Fillet",
+    "original": "Kakap Putih / Barramundi Fillet Bersih 1kg Tanpa Tulang dan Sisik | Premium | Fresh Frozen",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 390023450974,
+        "label": "Standar",
+        "price": 90000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24642860142,
+    "title": "Gabus Potong",
+    "original": "IKAN GABUS POTONG BERSIH 500GR FRESH FROZEN INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 247929928634,
+        "label": "500 gr",
+        "price": 45000,
+        "available": false
+      },
+      {
+        "id": 247929928635,
+        "label": "1 kg",
+        "price": 85000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24592101788,
+    "title": "Cumi Sedang",
+    "original": "CUMI SEDANG FRESH FROZEN PREMIUM SIAP MASAK TERMURAH",
+    "category": "Cumi & gurita",
+    "private": false,
+    "variants": [
+      {
+        "id": 69898410013,
+        "label": "500 gr,28-30/kg",
+        "price": 56000,
+        "available": true
+      },
+      {
+        "id": 69898410014,
+        "label": "1 kg,28-30/kg",
+        "price": 105000,
+        "available": true
+      },
+      {
+        "id": 215961205411,
+        "label": "500 gr,24-26/kg",
+        "price": 100000,
+        "available": false
+      },
+      {
+        "id": 215961205410,
+        "label": "500 gr,30-45/kg",
+        "price": 150000,
+        "available": false
+      },
+      {
+        "id": 215961205409,
+        "label": "1 kg,24-26/kg",
+        "price": 200000,
+        "available": false
+      },
+      {
+        "id": 215961205408,
+        "label": "1 kg,30-45/kg",
+        "price": 300000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24442100687,
+    "title": "Kepala Salmon",
+    "original": "KEPALA SALMON INSTAN PREMIUM TERMURAH",
+    "category": "Salmon",
+    "private": false,
+    "variants": [
+      {
+        "id": 248458306606,
+        "label": "Sebelah",
+        "price": 35000,
+        "available": true
+      },
+      {
+        "id": 248458306607,
+        "label": "Utuh",
+        "price": 65000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24393143625,
+    "title": "Etalase khusus",
+    "original": "ETALASE RESTO/GROSIR (JANGAN CO TANPA INFO DULU YA)",
+    "category": "Ikan",
+    "private": true,
+    "variants": [
+      {
+        "id": 243090000256,
+        "label": "Resto",
+        "price": 1000000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24392092526,
+    "title": "Bawal Putih",
+    "original": "IKAN BAWAL PUTIH INSTAN PREMIUM TERMURAH",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 247769279807,
+        "label": "Standar",
+        "price": 150000,
+        "available": false
+      }
+    ]
+  },
+  {
+    "id": 24246231296,
+    "title": "Baby Tuna Utuh",
+    "original": "IKAN BABY TUNA UTUH 1KG | FRESH FROZEN PREMIUM INSTAN",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 159242951773,
+        "label": "Standar",
+        "price": 45000,
+        "available": false
+      }
+    ]
+  }
+]

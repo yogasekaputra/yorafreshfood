@@ -1,0 +1,27 @@
+{
+  "kategori": "Seafood",
+  "kanal": {
+    "Shopee": "https://shopee.co.id/yorafreshfood",
+    "TikTok": null,
+    "Tokopedia": null,
+    "Offline": "Metland Cikarang"
+  },
+  "pengiriman": [
+    "Gojek",
+    "Grab",
+    "Lalamove",
+    "Bis",
+    "Paxel"
+  ],
+  "shopee": {
+    "status": "belum_diambil",
+    "total_terjual": null,
+    "rating_toko": null,
+    "jumlah_penilaian": null,
+    "tanggal_pengambilan": null
+  },
+  "nama": "Yora Fresh Food",
+  "whatsapp": "6287887485747",
+  "area": "Jabodetabek",
+  "berdiri": 2024
+}

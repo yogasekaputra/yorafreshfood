@@ -1,0 +1,36 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Yora Fresh Food • Konsep portofolio</title>
+<style>
+body{margin:0;color:#0b3944;background:#faf8f1;font:17px/1.5 system-ui}main{max-width:980px;margin:auto;padding:5vw}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid;padding-bottom:20px}strong{font-size:24px;letter-spacing:-1px}small{font: bold 12px monospace;letter-spacing:2px}h1{font:normal clamp(40px,6vw,80px)/1 Georgia;letter-spacing:-.045em;margin:44px 0 22px}em{color:#bc462b}button,select,textarea,input{font:inherit;border:1px solid #98aeab;border-radius:10px;padding:12px;background:white;color:inherit;box-sizing:border-box;max-width:100%}button{cursor:pointer;border-radius:30px;padding:10px 20px}button[aria-pressed=true],article{background:#093c49;color:white}nav{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 14px}article{padding:clamp(18px,4vw,42px);border-radius:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px}h2{font:normal 33px/1.1 Georgia;margin:12px 0}article small{color:#8ce0d4}select,textarea,input{width:100%;margin:6px 0 14px}textarea{height:160px;background:#e4f5ef}article button{background:#ffab89;border:none;color:#132f37;font-weight:bold}a{color:inherit}footer{margin-top:30px} @media(max-width:720px){article{grid-template-columns:1fr;gap:10px}}
+</style><main><header><strong>YORA • Fresh Food</strong><small>KONSEP 01</small></header>
+<h1>Pasokan seafood untuk<br><em>usaha Anda.</em></h1>
+<p>Pilih jenis usaha, cari produk, lalu susun permintaan harga dan jadwal pengiriman.</p>
+<nav></nav><article><div><small id=seg></small><h2></h2><p id=note></p><label>Produk<select></select></label><label>Jumlah, tujuan dan tanggal<input placeholder="Misal 5 kg, Depok, 12 Mei"></label></div>
+<div><label>Contoh pesan untuk admin<textarea readonly></textarea></label><button id=copy>Salin permintaan harga</button><p role=status></p></div></article>
+<footer><b>Bagaimana produk dikirim?</b><p>Produk dibeli segar lalu dibekukan. Yora menggunakan wadah thinwall atau kantong ziplock dengan ice gel. Tanyakan pilihan kurir sesuai tujuan dan waktu penerimaan.</p>
+<a href="https://shopee.co.id/yorafreshfood">Lihat toko di Shopee ↗</a></footer></main>
+<script>
+const products={"3": "Baby Gurita", "4": "Chuka Idako", "5": "Sontong/Balakutak", "6": "Cumi Besar", "7": "Cumi Jumbo", "8": "Cumi Kecil/Baby", "9": "Cumi Sedang", "10": "Ikan Bawal Hitam", "11": "Ikan Bawal Putih", "12": "Ikan Dori / Patin", "13": "Ikan Kakap Merah", "14": "Ikan Kembung Banjar", "15": "Ikan Selar Ekor Kuning", "16": "Kepala Kakap", "17": "Kepala Salmon Sebelah", "18": "Kepiting", "19": "Kerang Bambu", "20": "Kerang Batik", "21": "Kerang Hijau", "22": "Kerang Simping", "23": "Kulit Salmon", "24": "Fillet Lele Bumbu", "25": "Rahang/Sirip Salmon", "26": "Salmon Cube", "27": "Salmon Portion", "29": "Teri Nasi Basah Premium", "30": "Teri Nasi Basah", "31": "Belly Scrap/Tetelan Salmon", "32": "Tuna Portion", "33": "Udang Besar (Laut)", "34": "Udang Sedang (Laut)", "35": "Udang Kecil (Laut)", "36": "Udang Besar (50-60)", "37": "Udang Jumbo (30-40)", "38": "Udang Jumbo (Laut)", "39": "Udang Kecil (90-100)", "41": "Udang Kupas", "42": "Udang Sedang (60-70)", "43": "Udang Semi Jumbo (40-50)", "45": "Ampela Ayam", "48": "Dada Fillet", "49": "Kulit Ayam", "50": "Paha Atas", "51": "Paha Bawah", "52": "Paha Fillet", "53": "Paha Utuh", "54": "Sayap", "55": "Belut Sawah Fillet", "56": "Ikan Gabus", "57": "Ikan Nila", "58": "Kepala Salmon Utuh", "59": "Headless Lele Bumbu", "60": "Shishamo"};
+const segments=[
+['UMKM','Mulai dari kebutuhan menu harian','Untuk isian dimsum atau nasi goreng, bandingkan udang kupas dan cumi kecil.',[41,8,24],'Berapa minimum pembelian dan harga per kemasan?'],
+['Katering','Hitung kebutuhan per acara','Untuk nasi kotak, cek berat bersih dan jumlah potongan sebelum menghitung biaya per porsi.',[24,12,48],'Berapa isi per kemasan dan kapan pesanan bisa tiba sebelum produksi?'],
+['Retail','Pilih stok untuk dijual kembali','Bandingkan kemasan satuan dan tanyakan informasi label untuk produk di freezer toko.',[27,26,59],'Boleh minta harga reseller, foto label dan informasi masa simpan?'],
+['Restoran','Sesuaikan potongan dengan menu','Bandingkan salmon porsi dan udang berdasarkan ukuran yang dibutuhkan dapur.',[37,27,13],'Apa spesifikasi ukurannya dan apakah tersedia untuk pasokan rutin?']]
+const q=s=>document.querySelector(s), select=q('select'), msg=q('textarea')
+let current
+function update(){
+msg.value='Halo Yora, saya dari usaha '+current[0]+'. Mohon penawaran untuk '+select.value+'. '+(q('input').value.trim()+' ').trim()+' '+current[4]
+q('[role=status]').textContent=''
+}
+segments.forEach((s,i)=>{
+const b=document.createElement('button');b.textContent=s[0];q('nav').append(b)
+b.onclick=()=>{
+current=s; for(const el of q('nav').children)el.setAttribute('aria-pressed',el===b)
+q('#seg').textContent='0'+(i+1)+' / '+s[0].toUpperCase();q('h2').textContent=s[1];q('#note').textContent=s[2]
+select.replaceChildren()
+for(const [label,ids] of [['Pilihan awal',s[3]],['Produk lainnya',Object.keys(products).map(Number).filter(id=>!s[3].includes(id))]]){
+const group=document.createElement('optgroup');group.label=label;ids.forEach(id=>group.append(new Option(products[id])));select.append(group)}
+update()}
+})
+q('nav button').click();select.onchange=q('input').oninput=update
+q('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg.value);q('[role=status]').textContent='Pesan disalin.'}catch{msg.select();q('[role=status]').textContent='Salin teks yang dipilih.'}}
+</script></html>
