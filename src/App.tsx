@@ -1,3 +1,6 @@
+import { Marketplaces } from "./Marketplaces";
+import stores from "./marketplaces.json";
+import { Testimonials } from "./Testimonials";
 import { catalog } from "./catalog";
 import { price } from "./store";
 import { useRef, useState } from "react";
@@ -63,13 +66,13 @@ export function App({ catalogPage }: { catalogPage: boolean }) {
       </header>
       <main>{catalogPage ? <Catalog /> : <Home />}</main>
       <footer>
+        <Marketplaces />
         <div className="wrap">
           <b>Yora Fresh Food · Sejak 2024</b>
           <a href="https://www.google.com/maps/search/?api=1&query=Yora+Fresh+Food+Metland+Cikarang">
             Metland Cikarang →
           </a>
           <a href={wa()}>+62 878-8748-5747</a>
-          <a href="https://shopee.co.id/yorafreshfood">Shopee →</a>
         </div>
       </footer>
     </>
@@ -266,6 +269,7 @@ function Home() {
           </div>
         </div>
       </section>
+      <Testimonials />
       <section className="wrap split" id="pesan">
         <div>
           <span className="eyebrow">Cara pesan</span>
@@ -313,7 +317,7 @@ function Home() {
         <a className="btn" href={wa()}>
           Minta penawaran
         </a>
-        <a href="https://shopee.co.id/yorafreshfood">Belanja di Shopee ↗</a>
+        <a href={stores.Shopee}>Belanja di Shopee ↗</a>
       </section>
       <section className="wrap discover">
         <span className="eyebrow">Katalog Yora</span>
