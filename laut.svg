@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540">
+<defs>
+<pattern id="scale" width="18" height="20" patternUnits="userSpaceOnUse"><path d="M0 0Q17 10 0 20M9 -10Q26 0 9 10T9 30" fill="none" stroke="#f6f4de" stroke-width="1.1"/></pattern>
+<pattern id="line" width="6" height="4" patternTransform="rotate(30)" patternUnits="userSpaceOnUse"><path stroke="#fffde9" d="M0 0V4"/></pattern>
+<g id="fish" stroke="#07394b" stroke-width="3" stroke-linejoin="round">
+<path fill="#07394b" d="M128 51Q156 4 224 1L206 24Q247 7 320 53L270 67M212 126L295 166L281 125M363 91Q384 39 459 17L422 86L460 155Q390 138 363 91"/>
+<path fill="url(#line)" d="M128 51Q156 4 224 1L206 24Q247 7 320 53L270 67M212 126L295 166L281 125M363 91Q384 39 459 17L422 86L460 155Q390 138 363 91"/>
+<path fill="#fffce6" d="M4 84Q108 -15 269 37Q382 103 410 74L409 98Q380 89 295 124Q131 195 14 101L36 94Z"/>
+<path fill="currentColor" d="M4 84Q108 -15 269 37Q382 103 410 74L407 90Q295 79 196 98Q110 106 4 84Z"/>
+<path fill="url(#scale)" stroke="none" d="M80 39Q168 -4 269 37Q382 103 405 74L398 90Q279 133 95 128Z"/>
+<path fill="none" d="M77 41Q140 84 88 138M88 37Q156 89 98 139M49 110Q110 178 302 114M57 108Q115 164 319 106M63 105Q120 149 340 99"/>
+<path fill="#07394b" d="M117 90Q165 74 208 111Q144 115 117 90"/>
+<circle cx="58" cy="75" r="14" fill="#fffce6"/><circle cx="59" cy="75" r="7" fill="#07394b"/>
+</g></defs>
+<rect width="600" height="540" fill="#c3e8de"/>
+<circle cx="356" cy="229" r="171" fill="#f77149"/>
+<path d="M0 368Q100 313 246 377T600 320V540H0" fill="#5ab6aa"/>
+<g fill="none" stroke="#fffce6" stroke-width="2">
+<path transform='translate(0 0)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 10)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 20)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 30)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 40)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 50)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 60)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 70)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 80)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 90)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 100)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 110)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 120)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 130)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 140)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 150)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 160)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 170)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 180)' d='M-20 375Q87 298 240 382T620 317'/>
+<path transform='translate(0 190)' d='M-20 375Q87 298 240 382T620 317'/>
+</g><use href="#fish" color="#16776f" transform="translate(32 162) rotate(-17) scale(1.1)"/>
+<use href="#fish" color="#0a4659" transform="translate(560 295) rotate(14) scale(-.76 .76)"/>
+<use href="#fish" color="#227772" transform="translate(64 442) rotate(-11) scale(.5)"/>
+</svg>
