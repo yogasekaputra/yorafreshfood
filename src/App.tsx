@@ -1,64 +1,70 @@
-import { useState } from "react";
+import { catalog } from "./catalog";
+import { price } from "./store";
+import { useRef, useState } from "react";
 import { products, wa } from "./store";
-import { Catalog, Photo } from "./Catalog";
+import { Card, Catalog, Photo } from "./Catalog";
 export function App({ catalogPage }: { catalogPage: boolean }) {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <header className="wrap">
-        <a className="brand" href="/">
-          YORA<small>FRESH FOOD</small>
-        </a>
-        <nav
-          className={open ? "open" : ""}
-          onClick={() => setOpen(false)}
-          id="nav"
-        >
-          {[
-            ["/", "Beranda"],
-            ["/katalog/", "Katalog"],
-            ["/#bisnis", "Solusi Bisnis"],
-            ["/#tentang", "Tentang Kami"],
-          ].map(([url, label]) => (
-            <a
-              key={url}
-              href={url}
-              aria-current={
-                url === (catalogPage ? "/katalog/" : "/") ? "page" : undefined
-              }
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
-        <a className="btn" href={wa()}>
-          <svg
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
+      <header>
+        <div className="wrap mast">
+          <a className="brand" href="/">
+            YORA<small>FRESH FOOD</small>
+          </a>
+          <nav
+            className={open ? "open" : ""}
+            onClick={() => setOpen(false)}
+            id="nav"
           >
-            <path d="M4 17a10 10 0 1 1 3 3L2 22Z" />
-            <path d="M8 7q0 8 9 10l1-3-3-1-1 1-4-4 1-1-1-3Z" />
-          </svg>
-          WhatsApp
-        </a>
-        <button
-          id="menu"
-          aria-controls="nav"
-          aria-expanded={open}
-          onClick={() => setOpen(!open)}
-          aria-label="Menu"
-        >
-          ☰
-        </button>
+            {[
+              ["/", "Beranda"],
+              ["/katalog/", "Katalog"],
+
+              ["/#tentang", "Tentang Kami"],
+              ["/#bisnis", "Layanan"],
+              ["/#pesan", "Cara Pesan"],
+            ].map(([url, label]) => (
+              <a
+                key={url}
+                href={url}
+                aria-current={
+                  url === (catalogPage ? "/katalog/" : "/") ? "page" : undefined
+                }
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+          <a className="btn" href={wa()}>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+            >
+              <path d="M4 17a10 10 0 1 1 3 3L2 22Z" />
+              <path d="M8 7q0 8 9 10l1-3-3-1-1 1-4-4 1-1-1-3Z" />
+            </svg>
+            WhatsApp
+          </a>
+          <button
+            id="menu"
+            aria-controls="nav"
+            aria-expanded={open}
+            onClick={() => setOpen(!open)}
+            aria-label="Menu"
+          >
+            ☰
+          </button>
+        </div>
       </header>
       <main>{catalogPage ? <Catalog /> : <Home />}</main>
       <footer>
         <div className="wrap">
-          <b>Yora Fresh Food · 2024</b>
+          <b>Yora Fresh Food · Sejak 2024</b>
           <a href="https://www.google.com/maps/search/?api=1&query=Yora+Fresh+Food+Metland+Cikarang">
             Metland Cikarang →
           </a>
@@ -89,58 +95,87 @@ const segments = [
 ];
 
 function Home() {
+  const rail = useRef<HTMLDivElement>(null);
+  function slide(direction: number) {
+    const el = rail.current;
+    if (!el || !el.firstElementChild) return;
+    const end = el.scrollWidth - el.clientWidth;
+    const step = el.firstElementChild.clientWidth + 18;
+    el.scrollTo({
+      left:
+        direction > 0 && el.scrollLeft >= end - 2
+          ? 0
+          : direction < 0 && el.scrollLeft < 2
+            ? end
+            : el.scrollLeft + direction * step,
+      behavior: "smooth",
+    });
+  }
+  const picks = catalog.filter(
+    (p) =>
+      p.variants.some((v) => v.available) &&
+      [
+        "Udang",
+        "Salmon Portion 1 kg",
+        "Nila Fillet Marinasi",
+        "Cumi Besar",
+        "Baby Gurita",
+        "Kakap Merah",
+        "Aneka Potongan Ayam",
+        "Tuna Fillet Portion",
+      ].includes(p.title),
+  );
+
   return (
     <>
-      <section className="wrap hero">
-        <div>
-          <span className="eyebrow">
-            Metland Cikarang &nbsp; / &nbsp; Sejak 2024
-          </span>
-          <h1>
-            Seafood pilihan
-            <br />
-            untuk{" "}
-            <em>
-              bisnis
+      <div className="ocean">
+        <section className="wrap hero">
+          <div>
+            <span className="eyebrow">
+              Metland Cikarang &nbsp; / &nbsp; Sejak 2024
+            </span>
+            <h1>
+              Seafood untuk
               <br />
-              Anda.
-            </em>
-          </h1>
-          <p>
-            Pasokan seafood dan frozen food untuk UMKM, katering, retail, dan
-            restoran di seluruh Jabodetabek.
-          </p>
-          <div className="actions">
-            <a className="btn" href={wa()}>
-              Minta Penawaran →
-            </a>
-            <a href="/katalog/">Lihat Katalog →</a>
+              <em>rumah & usaha.</em>
+            </h1>
+            <p>
+              Dari udang vaname hingga salmon fillet, pesan eceran atau grosir
+              dari Cikarang untuk wilayah Jabodetabek.
+            </p>
+            <div className="actions">
+              <a className="btn" href="/katalog/">
+                Lihat katalog →
+              </a>
+              <a href={wa()}>Tanya harga grosir ↗</a>
+            </div>
           </div>
-        </div>
-        <figure>
-          <Photo
-            hero
-            src={
-              products.find((p) => p.title === "Salmon Portion 1 kg")
-                ?.variants[0].photo
-            }
-            title="Salmon Portion 1 kg"
-          />
-          <span className="stamp">
-            YORA
-            <br />✳<br />
-            FRESH FOOD
-          </span>
-        </figure>
-      </section>
+          <figure>
+            <Photo
+              hero
+              src={
+                products.find((p) => p.title === "Salmon Portion 1 kg")
+                  ?.variants[0].photo
+              }
+              title="Salmon Portion 1 kg"
+            />
+          </figure>
+        </section>
+      </div>
       <div className="strip">
         <div className="wrap">
           {[
-            "Dibekukan saat segar",
-            "Kemasan dengan ice gel",
-            "Kirim ke Jabodetabek",
-            "Harga khusus reseller",
-          ].map((label, i) => (
+            [catalog.length, "Produk"],
+            [new Set(catalog.map((p) => p.category)).size, "Kategori"],
+            [
+              catalog.reduce(
+                (n, p) => n + p.variants.filter((v) => v.available).length,
+                0,
+              ),
+              "Varian tersedia",
+            ],
+            ["2024", "Tahun berdiri"],
+          ].map(([value, label], i) => (
             <div key={label}>
               <svg
                 width="32"
@@ -162,28 +197,14 @@ function Home() {
                   }
                 />
               </svg>
-              {label}
+              <div>
+                <strong>{value}</strong>
+                {label}
+              </div>
             </div>
           ))}
         </div>
       </div>
-      <section className="wrap split" id="bisnis">
-        <div>
-          <span className="eyebrow">Solusi bisnis</span>
-          <h2>Apa kebutuhan dapur Anda?</h2>
-        </div>
-        <div>
-          {segments.map(([name, desc], i) => (
-            <details key={name} name="business" open={i === 0}>
-              <summary>{name}</summary>
-              <p>{desc}</p>
-              <a href={wa("Saya ingin menanyakan pasokan untuk " + name + ".")}>
-                Diskusikan kebutuhan →
-              </a>
-            </details>
-          ))}
-        </div>
-      </section>
       <section className="wrap split" id="tentang">
         <div>
           <span className="eyebrow">Tentang Yora</span>
@@ -200,7 +221,134 @@ function Home() {
             Pilihan pengiriman meliputi GoSend, GrabExpress, Lalamove, bus, dan
             Paxel sesuai tujuan.
           </p>
-          <a href="/katalog/">Jelajahi produk →</a>
+          <a
+            className="btn"
+            href={wa("Saya ingin tahu lebih lanjut tentang produk Yora.")}
+          >
+            Hubungi kami →
+          </a>
+        </div>
+      </section>
+      <section id="bisnis" className="wrap services">
+        <h2>Pasokan untuk usaha Anda</h2>
+        <p>
+          Pilih jenis usaha untuk membicarakan produk, jumlah pesanan, dan
+          jadwal kirim dengan tim Yora.
+        </p>
+        <div>
+          {segments.map(([name, desc]) => (
+            <a
+              key={name}
+              href={wa("Saya ingin menanyakan pasokan untuk " + name + ".")}
+            >
+              <h3>{name} ↗</h3>
+              <p>{desc}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section className="featured">
+        <div className="wrap">
+          <h2>Pilihan produk Yora</h2>
+          <div ref={rail} className="cards rail">
+            {picks.map((p) => (
+              <Card key={p.id} p={p} hidden={false} />
+            ))}
+          </div>
+          <div className="controls">
+            <button aria-label="Sebelumnya" onClick={() => slide(-1)}>
+              ←
+            </button>
+            <a href="/katalog/">Lihat semua produk</a>
+            <button aria-label="Berikutnya" onClick={() => slide(1)}>
+              →
+            </button>
+          </div>
+        </div>
+      </section>
+      <section className="wrap split" id="pesan">
+        <div>
+          <span className="eyebrow">Cara pesan</span>
+          <h2>Pesan lewat WhatsApp</h2>
+          <a
+            href={wa(
+              "Saya ingin memesan produk. Boleh dibantu cek stok dan ongkir?",
+            )}
+          >
+            Mulai percakapan ↗
+          </a>
+        </div>
+        <div>
+          {[
+            [
+              "Bagaimana cara memesan?",
+              "Pilih produk, ukuran, dan berat di katalog. Ketuk “Tanya grosir” atau “Tanya stok” untuk membuka WhatsApp, lalu tambahkan jumlah pesanan dan kecamatan tujuan agar kami bisa mengecek stok dan ongkir.",
+            ],
+            [
+              "Apakah bisa dikirim hari ini?",
+              "Pengiriman instan dan same day tersedia sesuai area dan jadwal kurir. Konfirmasikan waktu pengiriman sebelum memesan.",
+            ],
+            [
+              "Bagaimana produk dikemas?",
+              "Kami menggunakan wadah atau kantong ziplock dengan ice gel agar produk tetap dingin selama perjalanan.",
+            ],
+            [
+              "Berapa minimal pembelian grosir?",
+              "Kirim nama produk dan jumlah yang Anda perlukan. Tim Yora akan menginformasikan minimum pembelian dan harga untuk pesanan Anda.",
+            ],
+          ].map(([q, a]) => (
+            <details key={q}>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <section className="wrap call">
+        <h2>Butuh pasokan rutin?</h2>
+        <p>
+          Kirim daftar produk, jumlah, dan lokasi pengiriman untuk mendapatkan
+          penawaran grosir.
+        </p>
+        <a className="btn" href={wa()}>
+          Minta penawaran
+        </a>
+        <a href="https://shopee.co.id/yorafreshfood">Belanja di Shopee ↗</a>
+      </section>
+      <section className="wrap discover">
+        <span className="eyebrow">Katalog Yora</span>
+        <div className="sectionhead">
+          <h2>Pilih kategori</h2>
+          <a href="/katalog/">Semua produk →</a>
+        </div>
+        <div className="departments">
+          {Array.from(new Set(catalog.map((p) => p.category))).map(
+            (category) => {
+              const items = catalog.filter((p) => p.category === category);
+              const prices = items.flatMap((p) =>
+                p.variants.filter((v) => v.available).map((v) => v.price),
+              );
+              return (
+                <a
+                  key={category}
+                  href={"/katalog/?kategori=" + encodeURIComponent(category)}
+                >
+                  <small>{items.length} produk</small>
+                  <h3>{category}</h3>
+                  <span>
+                    {prices.length
+                      ? "Mulai " + price(Math.min(...prices))
+                      : "Stok habis"}
+                  </span>
+                </a>
+              );
+            },
+          )}
+          <a href={wa()}>
+            <small>Untuk usaha</small>
+            <h3>Harga grosir</h3>
+            <span>Hubungi Yora ↗</span>
+          </a>
         </div>
       </section>
     </>

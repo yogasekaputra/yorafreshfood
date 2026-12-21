@@ -123,7 +123,7 @@ function Picker({
   );
 }
 
-function Card({ p, hidden }: { p: Product; hidden: boolean }) {
+export function Card({ p, hidden }: { p: Product; hidden: boolean }) {
   const [variant, setVariant] = useState<Choice>(p.variants[0]);
   const [open, setOpen] = useState(false);
   const inquiry = wa(
@@ -190,6 +190,10 @@ const keywords = catalog.map((p) =>
 export function Catalog() {
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("");
+  useEffect(() => {
+    const value = new URLSearchParams(location.search).get("kategori");
+    if (value && categories.includes(value)) setCategory(value);
+  }, []);
   const input = useRef<HTMLInputElement>(null);
   const visible = catalog.map(
     (p, i) =>
