@@ -6,14 +6,15 @@
     "doc": "docs"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build && tsx scripts/prerender.tsx",
-    "preview": "vite preview",
-    "predev": "node scripts/database.mjs",
-    "prebuild": "node scripts/database.mjs",
-    "db": "node scripts/database.mjs",
-    "admin": "node scripts/admin.mjs",
-    "test": "npm run build && node scripts/check.mjs"
+    "dev": "node --env-file-if-exists=.env server/index.js --dev",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "build": "vite build && vite build --ssr server/render.jsx --outDir dist-ssr && node scripts/prerender.js",
+    "test": "node --check server/app.js && npm run build && node scripts/check.mjs && node scripts/check-products.mjs && node --test",
+    "migrate": "node --env-file-if-exists=.env scripts/migrate.js --import-sqlite",
+    "test:local": "node --env-file=.env scripts/check-local.js",
+    "prepare:products": "node scripts/prepare-products.js",
+    "prepare:sql": "node scripts/prepare-production.js",
+    "test:import": "node --env-file-if-exists=.env scripts/check-production.js"
   },
   "repository": {
     "type": "git",
@@ -30,20 +31,25 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "autoprefixer": "^10.4.20",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "lucide-react": "^0.460.0",
+    "mysql2": "^3.26.6",
+    "parse5": "^8.1.1",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.15"
   },
   "engines": {
     "node": ">=22.13.0"
   },
   "private": true,
   "devDependencies": {
-    "@types/node": "^26.6.12",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.3.3",
     "prettier": "^3.10.3",
-    "tsx": "^4.23.16",
-    "typescript": "^7.1.2",
-    "vite": "^8.4.4"
+    "sharp": "^0.35.6",
+    "vite": "^7.3.8"
   }
 }

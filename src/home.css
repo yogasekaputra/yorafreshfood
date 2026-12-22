@@ -1,0 +1,112 @@
+@config "../tailwind.home.js";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-padding-top: 84px;
+  scroll-behavior: smooth;
+}
+body {
+  background: #f8fafb;
+  color: #1e3a46;
+}
+dialog::backdrop {
+  background: #072b3a88;
+  backdrop-filter: blur(3px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog {
+  color: #0a3d52;
+  overscroll-behavior: contain;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+:focus-visible {
+  outline: 3px solid #5bb5b5;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+  color: #bc3d26;
+}
+
+.section-description {
+  margin: 0.5rem 0 1.5rem;
+  color: #506975;
+  line-height: 1.6;
+}
+#testimoni .section-description {
+  margin-bottom: 0;
+}
+#beranda {
+  background:
+    linear-gradient(90deg, #fff 0%, #ffffffed 37%, transparent 64%),
+    url("./hero-yora.webp") right center/cover no-repeat;
+}
+#beranda h1,
+#beranda p {
+  max-width: min(54%, 36rem);
+}
+#beranda h1 {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  line-height: 1.1;
+}
+@media (max-width: 767px) {
+  #beranda {
+    background:
+      linear-gradient(white calc(100% - 57vw), transparent calc(100% - 42vw)),
+      url("./hero-yora.webp") right bottom/auto 57vw no-repeat;
+    padding-bottom: 47vw;
+  }
+  #beranda h1,
+  #beranda p {
+    max-width: 100%;
+  }
+  #beranda > div {
+    padding-bottom: 0;
+  }
+}
+.yora-rail {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-block: 4px;
+  margin-block: -4px;
+}
+.yora-rail > * {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.yora-rail:focus-visible,
+.yora-rail > button:focus-visible {
+  outline-offset: -4px;
+}
+@media (min-width: 640px) {
+  .yora-rail > * {
+    flex-basis: calc((100% - 1.25rem) / 2);
+  }
+}
+@media (min-width: 1024px) {
+  .yora-rail > * {
+    flex-basis: calc((100% - 2.5rem) / 3);
+  }
+  #product-grid.yora-rail > * {
+    flex-basis: calc((100% - 3.75rem) / 4);
+  }
+}

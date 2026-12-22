@@ -1,5 +1,100 @@
 [
   {
+    "id": 57672093313,
+    "title": "Nila Bersih 2 Ekor",
+    "original": "Ikan Nila Bersih",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 386770726708,
+        "label": "Bersih 2 ekor",
+        "price": 21900,
+        "available": false,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 47018420117,
+    "title": "Ikan Potong & Marinasi",
+    "original": "IKAN POTONG BERSIH DAN MARINASI",
+    "category": "Ikan",
+    "private": false,
+    "variants": [
+      {
+        "id": 118803340717,
+        "label": "Nila mujair 500gr",
+        "price": 19900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 118803340720,
+        "label": "Teri ceples",
+        "price": 20500,
+        "available": true,
+        "stock": 7
+      },
+      {
+        "id": 118803340721,
+        "label": "Bandeng presto",
+        "price": 21900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 321546678881,
+        "label": "Patin Marinasi",
+        "price": 45000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 321546678882,
+        "label": "Patin Polos",
+        "price": 42000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 321546678884,
+        "label": "Nila Polos Jumbo",
+        "price": 80000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 118803340718,
+        "label": "Wader marinasi",
+        "price": 16900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 118803340719,
+        "label": "Kuniran 500gr",
+        "price": 20500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 119624089167,
+        "label": "Tongkol asap",
+        "price": 20500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 321546678883,
+        "label": "Nila Marinasi Kecil",
+        "price": 40000,
+        "available": false,
+        "stock": 0
+      }
+    ]
+  },
+  {
     "id": 45014869815,
     "title": "Nila Fillet Marinasi",
     "original": "Ikan Nila Fillet Marinasi Premium",
@@ -10,7 +105,8 @@
         "id": 267823988295,
         "label": "Standar",
         "price": 56900,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -25,7 +121,8 @@
         "id": 262174526772,
         "label": "1000 gr",
         "price": 300000,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -40,7 +137,8 @@
         "id": 118729252981,
         "label": "Standar",
         "price": 100000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -52,16 +150,18 @@
     "private": false,
     "variants": [
       {
-        "id": 177001963713,
-        "label": "500 gr",
-        "price": 55900,
-        "available": true
-      },
-      {
         "id": 177001963714,
         "label": "1 kg",
-        "price": 109900,
-        "available": true
+        "price": 118900,
+        "available": true,
+        "stock": 4
+      },
+      {
+        "id": 177001963713,
+        "label": "500 gr",
+        "price": 59900,
+        "available": true,
+        "stock": 2
       }
     ]
   },
@@ -73,28 +173,32 @@
     "private": false,
     "variants": [
       {
-        "id": 29591202926,
-        "label": "500 gr,8-10/kg",
-        "price": 80000,
-        "available": false
-      },
-      {
-        "id": 29591202927,
-        "label": "500 gr,10-14/kg",
-        "price": 90000,
-        "available": false
-      },
-      {
         "id": 29591202928,
         "label": "1 kg,8-10/kg",
         "price": 160000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 29591202925,
         "label": "1 kg,10-14/kg",
         "price": 180000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 29591202926,
+        "label": "500 gr,8-10/kg",
+        "price": 80000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 29591202927,
+        "label": "500 gr,10-14/kg",
+        "price": 90000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -106,16 +210,18 @@
     "private": false,
     "variants": [
       {
-        "id": 185836395471,
-        "label": "SEDANG (3 - 5)",
-        "price": 85000,
-        "available": false
-      },
-      {
         "id": 185836395472,
         "label": "BESAR (2 - 3)",
         "price": 90000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 185836395471,
+        "label": "SEDANG (3 - 5)",
+        "price": 85000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -130,7 +236,8 @@
         "id": 206040299591,
         "label": "Standar",
         "price": 50000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -145,19 +252,22 @@
         "id": 295287838393,
         "label": "Standar",
         "price": 25000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 295287838394,
         "label": "Premium",
         "price": 25900,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 300953995117,
         "label": "ASIN Premium",
-        "price": 30000,
-        "available": false
+        "price": 17900,
+        "available": true,
+        "stock": 109
       }
     ]
   },
@@ -172,13 +282,15 @@
         "id": 336341826617,
         "label": "Hitam",
         "price": 24900,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 336341826616,
         "label": "Merah",
         "price": 24900,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -192,14 +304,16 @@
       {
         "id": 188648947259,
         "label": "500 gr",
-        "price": 150000,
-        "available": true
+        "price": 83900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 188648947260,
         "label": "1 kg",
-        "price": 200000,
-        "available": true
+        "price": 165900,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -214,7 +328,8 @@
         "id": 168747353653,
         "label": "Standar",
         "price": 60000,
-        "available": true
+        "available": true,
+        "stock": 1
       }
     ]
   },
@@ -229,13 +344,15 @@
         "id": 252769443136,
         "label": "500 gr",
         "price": 65000,
-        "available": true
+        "available": false,
+        "stock": 0
       },
       {
         "id": 252769443137,
         "label": "1 kg",
         "price": 130000,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -250,13 +367,15 @@
         "id": 227408138876,
         "label": "500Gr",
         "price": 55000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 227408138877,
         "label": "1Kg",
         "price": 95000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -268,34 +387,46 @@
     "private": false,
     "variants": [
       {
-        "id": 300387661861,
-        "label": "Paha Bawah",
-        "price": 72500,
-        "available": true
-      },
-      {
-        "id": 300387661862,
-        "label": "Fillet Dada",
-        "price": 75000,
-        "available": true
-      },
-      {
-        "id": 300387661863,
-        "label": "Fillet Paha",
-        "price": 75000,
-        "available": true
-      },
-      {
         "id": 290758260954,
-        "label": "Ayam potong",
+        "label": "Kulit",
         "price": 40000,
-        "available": false
+        "available": true,
+        "stock": 1
       },
       {
         "id": 300387661860,
         "label": "Sayap",
         "price": 60000,
-        "available": false
+        "available": true,
+        "stock": 2
+      },
+      {
+        "id": 300387661861,
+        "label": "Paha Bawah",
+        "price": 72500,
+        "available": true,
+        "stock": 2
+      },
+      {
+        "id": 300387661862,
+        "label": "Fillet Dada",
+        "price": 75000,
+        "available": true,
+        "stock": 2
+      },
+      {
+        "id": 351693402758,
+        "label": "Ceker",
+        "price": 20500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 300387661863,
+        "label": "Fillet Paha",
+        "price": 75000,
+        "available": true,
+        "stock": 1
       }
     ]
   },
@@ -307,16 +438,18 @@
     "private": false,
     "variants": [
       {
-        "id": 109493530024,
-        "label": "500 gr",
-        "price": 23000,
-        "available": false
-      },
-      {
         "id": 109493530025,
         "label": "1 kg",
         "price": 40000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 109493530024,
+        "label": "500 gr",
+        "price": 23000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -328,22 +461,25 @@
     "private": false,
     "variants": [
       {
-        "id": 237805261723,
-        "label": "Saku",
-        "price": 39900,
-        "available": true
-      },
-      {
         "id": 237805261722,
         "label": "Round/bulat",
         "price": 50000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 237805261723,
+        "label": "Saku",
+        "price": 39900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 237805261724,
         "label": "Tetelan",
         "price": 50000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -355,16 +491,18 @@
     "private": false,
     "variants": [
       {
-        "id": 257769393961,
-        "label": "500 Gr",
-        "price": 60000,
-        "available": false
-      },
-      {
         "id": 257769393962,
         "label": "1 Kg",
         "price": 120000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 257769393961,
+        "label": "500 Gr",
+        "price": 60000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -376,64 +514,25 @@
     "private": false,
     "variants": [
       {
-        "id": 208538754543,
-        "label": "Shortplate Yoshinoya",
-        "price": 100000,
-        "available": true
-      },
-      {
-        "id": 208538754542,
-        "label": "Shortplate Teriyaki",
-        "price": 125000,
-        "available": true
-      },
-      {
-        "id": 440482319030,
-        "label": "Giling 250gr",
-        "price": 32000,
-        "available": false
-      },
-      {
         "id": 440482319029,
-        "label": "Yoshinoya 500gr",
-        "price": 68900,
-        "available": false
+        "label": "Yoshinoya lemak bnyk",
+        "price": 72900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 208538754538,
         "label": "Giling standar",
         "price": 85000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 440482319028,
         "label": "Teriyaki 500gr",
         "price": 85900,
-        "available": false
-      },
-      {
-        "id": 208538754544,
-        "label": "Giling low fat",
-        "price": 95000,
-        "available": false
-      },
-      {
-        "id": 208538754540,
-        "label": "Melt Saikoro Standar",
-        "price": 120000,
-        "available": false
-      },
-      {
-        "id": 208538754541,
-        "label": "Melt Saikoro Special",
-        "price": 145000,
-        "available": false
-      },
-      {
-        "id": 208538754539,
-        "label": "Meltique Tanderloin",
-        "price": 165000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -448,7 +547,8 @@
         "id": 252769233384,
         "label": "Standar",
         "price": 50000,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -460,16 +560,18 @@
     "private": false,
     "variants": [
       {
-        "id": 208264713874,
-        "label": "500 Gr",
-        "price": 80000,
-        "available": false
-      },
-      {
         "id": 208264713875,
         "label": "1 Kg",
         "price": 160000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 208264713874,
+        "label": "500 Gr",
+        "price": 80000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -484,7 +586,8 @@
         "id": 247769296773,
         "label": "Standar",
         "price": 80000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -496,52 +599,60 @@
     "private": false,
     "variants": [
       {
-        "id": 242568515304,
-        "label": "Udang Sedang 500gr",
-        "price": 55000,
-        "available": true
-      },
-      {
-        "id": 242568515308,
-        "label": "Udang Kecil 500gr",
-        "price": 55000,
-        "available": true
-      },
-      {
-        "id": 242568515306,
-        "label": "Udang Besar 500gr",
-        "price": 60000,
-        "available": true
-      },
-      {
-        "id": 242568515301,
-        "label": "Udang Kecil 1Kg",
-        "price": 90000,
-        "available": true
-      },
-      {
-        "id": 242568515305,
-        "label": "Udang Sedang 1KG",
-        "price": 100000,
-        "available": true
-      },
-      {
-        "id": 242568515307,
-        "label": "Udang Besar 1Kg",
-        "price": 110000,
-        "available": true
-      },
-      {
         "id": 242568515302,
         "label": "Udang Jumbo 500gr",
         "price": 70000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 242568515303,
         "label": "Udang Jumbo 1 KG",
         "price": 120000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 242568515304,
+        "label": "Udang Sedang 500gr",
+        "price": 55000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 242568515305,
+        "label": "Udang Sedang 1KG",
+        "price": 100000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 242568515306,
+        "label": "Udang Besar 500gr",
+        "price": 60000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 242568515307,
+        "label": "Udang Besar 1Kg",
+        "price": 110000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 242568515308,
+        "label": "Udang Kecil 500gr",
+        "price": 55000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 242568515301,
+        "label": "Udang Kecil 1Kg",
+        "price": 90000,
+        "available": true,
+        "stock": 100
       }
     ]
   },
@@ -553,28 +664,32 @@
     "private": false,
     "variants": [
       {
-        "id": 99868895018,
-        "label": "500 gr,Super Jumbo (25-30)",
-        "price": 79900,
-        "available": true
-      },
-      {
         "id": 99868895017,
         "label": "500 gr,Jumbo (30-40)",
         "price": 125000,
-        "available": true
+        "available": true,
+        "stock": 3
       },
       {
-        "id": 99868895020,
-        "label": "1 kg,Super Jumbo (25-30)",
-        "price": 157900,
-        "available": true
+        "id": 99868895018,
+        "label": "500 gr,Super Jumbo (25-30)",
+        "price": 79900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 99868895019,
         "label": "1 kg,Jumbo (30-40)",
         "price": 250000,
-        "available": true
+        "available": true,
+        "stock": 2
+      },
+      {
+        "id": 99868895020,
+        "label": "1 kg,Super Jumbo (25-30)",
+        "price": 157900,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -589,7 +704,8 @@
         "id": 233874407701,
         "label": "Standar",
         "price": 45000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -604,7 +720,8 @@
         "id": 205897864391,
         "label": "Standar",
         "price": 1000,
-        "available": true
+        "available": true,
+        "stock": 42
       }
     ]
   },
@@ -619,13 +736,15 @@
         "id": 227446727823,
         "label": "500 Gr",
         "price": 60000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 227446727824,
         "label": "1 Kg",
         "price": 120000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -637,76 +756,88 @@
     "private": false,
     "variants": [
       {
-        "id": 280369474646,
-        "label": "500 gr,90-100 (Kecil)",
-        "price": 71500,
-        "available": true
-      },
-      {
-        "id": 280369474645,
-        "label": "500 gr,60-80 (Sedang)",
-        "price": 76500,
-        "available": true
-      },
-      {
-        "id": 280369474644,
-        "label": "500 gr,50-60 (Besar)",
-        "price": 82500,
-        "available": true
-      },
-      {
-        "id": 280369474643,
-        "label": "500 gr,40-50 (Semi Jumbo)",
-        "price": 90000,
-        "available": true
-      },
-      {
-        "id": 280369474638,
-        "label": "500 gr,30-40 (Jumbo)",
-        "price": 102500,
-        "available": true
-      },
-      {
-        "id": 280369474640,
-        "label": "1 kg,90-100 (Kecil)",
-        "price": 135000,
-        "available": true
-      },
-      {
         "id": 280369474639,
         "label": "1 kg,60-80 (Sedang)",
         "price": 147000,
-        "available": true
-      },
-      {
-        "id": 280369474642,
-        "label": "1 kg,50-60 (Besar)",
-        "price": 157500,
-        "available": true
+        "available": false,
+        "stock": 0
       },
       {
         "id": 280369474641,
         "label": "1 kg,40-50 (Semi Jumbo)",
         "price": 172500,
-        "available": true
-      },
-      {
-        "id": 280369474647,
-        "label": "1 kg,30-40 (Jumbo)",
-        "price": 192500,
-        "available": true
+        "available": false,
+        "stock": 0
       },
       {
         "id": 138392022075,
         "label": "500 gr,25-30 (Super Jumbo)",
         "price": 69900,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474644,
+        "label": "500 gr,50-60 (Besar)",
+        "price": 82500,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 138392022074,
         "label": "1 kg,25-30 (Super Jumbo)",
         "price": 134500,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474640,
+        "label": "1 kg,90-100 (Kecil)",
+        "price": 135000,
+        "available": true,
+        "stock": 2
+      },
+      {
+        "id": 280369474642,
+        "label": "1 kg,50-60 (Besar)",
+        "price": 157500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474645,
+        "label": "500 gr,60-80 (Sedang)",
+        "price": 76500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474646,
+        "label": "500 gr,90-100 (Kecil)",
+        "price": 71500,
+        "available": true,
+        "stock": 3
+      },
+      {
+        "id": 280369474643,
+        "label": "500 gr,40-50 (Semi Jumbo)",
+        "price": 90000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474647,
+        "label": "1 kg,30-40 (Jumbo)",
+        "price": 192500,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 280369474638,
+        "label": "500 gr,30-40 (Jumbo)",
+        "price": 102500,
+        "available": true,
+        "stock": 1
       }
     ]
   },
@@ -718,40 +849,18 @@
     "private": false,
     "variants": [
       {
-        "id": 446520564199,
-        "label": "Frozen KJP,1kg",
-        "price": 35900,
-        "available": true
+        "id": 371827168789,
+        "label": "BESAR (2-3),250-300",
+        "price": 29900,
+        "available": false,
+        "stock": 0
       },
       {
-        "id": 196421521091,
-        "label": "SEDANG (3 - 5),380-450gr",
-        "price": 30900,
-        "available": false
-      },
-      {
-        "id": 196421521092,
-        "label": "SEDANG (3 - 5),450-550gr",
-        "price": 33900,
-        "available": false
-      },
-      {
-        "id": 446520564196,
-        "label": "SEDANG (3 - 5),1kg",
-        "price": 61500,
-        "available": false
-      },
-      {
-        "id": 446520564197,
-        "label": "Frozen KJP,380-450gr",
-        "price": 90000,
-        "available": false
-      },
-      {
-        "id": 446520564198,
-        "label": "Frozen KJP,450-550gr",
-        "price": 90000,
-        "available": false
+        "id": 371827168790,
+        "label": "Frozen KJP,250-300",
+        "price": 100000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -765,50 +874,58 @@
       {
         "id": 281458334735,
         "label": "Rahang 250gr",
-        "price": 14900,
-        "available": true
-      },
-      {
-        "id": 218690274228,
-        "label": "Kepala sebelah",
-        "price": 20000,
-        "available": true
-      },
-      {
-        "id": 218690274225,
-        "label": "Portion 100gr",
-        "price": 35000,
-        "available": true
-      },
-      {
-        "id": 218690274230,
-        "label": "Kulit 250gr",
-        "price": 50000,
-        "available": true
-      },
-      {
-        "id": 218690274227,
-        "label": "Scrap 250gr",
-        "price": 50000,
-        "available": true
+        "price": 20500,
+        "available": true,
+        "stock": 109
       },
       {
         "id": 281458334736,
         "label": "Cube 250gr",
         "price": 80000,
-        "available": true
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 218690274225,
+        "label": "Portion 100gr",
+        "price": 35000,
+        "available": true,
+        "stock": 61
       },
       {
         "id": 218690274226,
         "label": "Cube 100gr",
-        "price": 25900,
-        "available": false
+        "price": 31900,
+        "available": true,
+        "stock": 21
+      },
+      {
+        "id": 218690274227,
+        "label": "Scrap 250gr",
+        "price": 50000,
+        "available": true,
+        "stock": 3
+      },
+      {
+        "id": 218690274228,
+        "label": "Kepala sebelah",
+        "price": 20000,
+        "available": true,
+        "stock": 108
       },
       {
         "id": 218690274229,
         "label": "Kepala utuh",
         "price": 40000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 218690274230,
+        "label": "Kulit 250gr",
+        "price": 50000,
+        "available": true,
+        "stock": 4
       }
     ]
   },
@@ -820,28 +937,32 @@
     "private": false,
     "variants": [
       {
-        "id": 341276939521,
-        "label": "Tanpa Kepala isi 4",
-        "price": 28900,
-        "available": true
-      },
-      {
         "id": 198454054790,
         "label": "Fillet Marinasi",
         "price": 43900,
-        "available": true
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 341276939521,
+        "label": "Tanpa Kepala isi 4",
+        "price": 28900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 341276939522,
         "label": "Fillet Polos",
         "price": 42900,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 198454054789,
         "label": "Tanpa Kepala isi 8",
         "price": 47900,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -856,7 +977,8 @@
         "id": 147746486078,
         "label": "Standar",
         "price": 55000,
-        "available": true
+        "available": true,
+        "stock": 4
       }
     ]
   },
@@ -868,16 +990,18 @@
     "private": false,
     "variants": [
       {
-        "id": 243444438099,
-        "label": "Halus",
-        "price": 40000,
-        "available": false
-      },
-      {
         "id": 243444438100,
         "label": "Urat",
         "price": 50000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 243444438099,
+        "label": "Halus",
+        "price": 40000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -892,37 +1016,43 @@
         "id": 223837103591,
         "label": "RAHANG SALMON 250GR",
         "price": 23000,
-        "available": true
-      },
-      {
-        "id": 223837103593,
-        "label": "SALMON HEAD",
-        "price": 23000,
-        "available": true
-      },
-      {
-        "id": 223837103590,
-        "label": "SALMON PORTION 100GR",
-        "price": 37000,
-        "available": true
+        "available": true,
+        "stock": 100
       },
       {
         "id": 223837103592,
         "label": "BELLY SCRAP 250GR",
         "price": 40000,
-        "available": true
+        "available": true,
+        "stock": 100
       },
       {
-        "id": 223837103589,
-        "label": "SALMON SKIN 250GR",
-        "price": 50000,
-        "available": true
+        "id": 223837103593,
+        "label": "SALMON HEAD",
+        "price": 23000,
+        "available": true,
+        "stock": 1000
       },
       {
         "id": 247703682821,
         "label": "SALMON CUBE 250 GR",
         "price": 80000,
-        "available": true
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 223837103589,
+        "label": "SALMON SKIN 250GR",
+        "price": 50000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 223837103590,
+        "label": "SALMON PORTION 100GR",
+        "price": 37000,
+        "available": true,
+        "stock": 100
       }
     ]
   },
@@ -934,40 +1064,67 @@
     "private": false,
     "variants": [
       {
-        "id": 258702366438,
-        "label": "Asin,250 gr",
-        "price": 40000,
-        "available": false
+        "id": 258702366440,
+        "label": "Asin,1 kg",
+        "price": 120000,
+        "available": true,
+        "stock": 2
       },
       {
-        "id": 258702366435,
-        "label": "Tawar,250 gr",
-        "price": 40000,
-        "available": false
+        "id": 259378628365,
+        "label": "Tawar pack plastik,500 gr",
+        "price": 43900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 258702366439,
         "label": "Asin,500 gr",
         "price": 60000,
-        "available": false
+        "available": true,
+        "stock": 5
+      },
+      {
+        "id": 258702366435,
+        "label": "Tawar,250 gr",
+        "price": 40000,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 258702366438,
+        "label": "Asin,250 gr",
+        "price": 40000,
+        "available": true,
+        "stock": 5
       },
       {
         "id": 258702366436,
         "label": "Tawar,500 gr",
         "price": 60000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 258702366437,
         "label": "Tawar,1 kg",
         "price": 120000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
-        "id": 258702366440,
-        "label": "Asin,1 kg",
-        "price": 120000,
-        "available": false
+        "id": 259378628364,
+        "label": "Tawar pack plastik,1 kg",
+        "price": 85900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 259378628363,
+        "label": "Tawar pack plastik,250 gr",
+        "price": 22900,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -982,13 +1139,15 @@
         "id": 252770240860,
         "label": "NON-TELUR",
         "price": 200000,
-        "available": false
+        "available": false,
+        "stock": 0
       },
       {
         "id": 252770240859,
         "label": "TELUR",
         "price": 250000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1003,13 +1162,15 @@
         "id": 177001964175,
         "label": "500 gr",
         "price": 80000,
-        "available": true
+        "available": false,
+        "stock": 0
       },
       {
         "id": 177001964176,
         "label": "1 kg",
         "price": 160000,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1024,7 +1185,8 @@
         "id": 242828925054,
         "label": "Standar",
         "price": 45000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1039,7 +1201,8 @@
         "id": 198475032280,
         "label": "Standar",
         "price": 65000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1054,7 +1217,8 @@
         "id": 205836090626,
         "label": "Standar",
         "price": 25000,
-        "available": true
+        "available": true,
+        "stock": 5
       }
     ]
   },
@@ -1068,20 +1232,23 @@
       {
         "id": 285953940109,
         "label": "250 gr",
-        "price": 40000,
-        "available": false
+        "price": 22900,
+        "available": true,
+        "stock": 9
       },
       {
         "id": 285953940110,
         "label": "500 gr",
-        "price": 60000,
-        "available": false
+        "price": 42900,
+        "available": true,
+        "stock": 1
       },
       {
         "id": 285953940111,
         "label": "1 kg",
-        "price": 120000,
-        "available": false
+        "price": 83900,
+        "available": true,
+        "stock": 2
       }
     ]
   },
@@ -1096,7 +1263,8 @@
         "id": 198264669441,
         "label": "Standar",
         "price": 54900,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1108,64 +1276,74 @@
     "private": false,
     "variants": [
       {
-        "id": 185760071320,
-        "label": "Cumi Kecil 500gr",
-        "price": 50000,
-        "available": true
-      },
-      {
-        "id": 185760071315,
-        "label": "Cumi Balakutak 500gr",
-        "price": 55000,
-        "available": true
-      },
-      {
-        "id": 185760071317,
-        "label": "Cumi Sedang 500gr",
-        "price": 65000,
-        "available": true
-      },
-      {
-        "id": 185760071319,
-        "label": "Cumi Besar 500gr",
-        "price": 70000,
-        "available": true
-      },
-      {
         "id": 185760071316,
         "label": "Cumi Balakutak 1Kg",
         "price": 85000,
-        "available": true
-      },
-      {
-        "id": 185760071314,
-        "label": "Cumi Kecil 1Kg",
-        "price": 90000,
-        "available": true
-      },
-      {
-        "id": 185760071321,
-        "label": "Cumi Sedang 1Kg",
-        "price": 120000,
-        "available": true
-      },
-      {
-        "id": 185760071323,
-        "label": "Cumi Besar 1 Kg",
-        "price": 130000,
-        "available": true
+        "available": true,
+        "stock": 100
       },
       {
         "id": 185760071322,
         "label": "Cumi Jumbo 1Kg",
         "price": 100000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 185760071314,
+        "label": "Cumi Kecil 1Kg",
+        "price": 90000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 185760071323,
+        "label": "Cumi Besar 1 Kg",
+        "price": 130000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 185760071319,
+        "label": "Cumi Besar 500gr",
+        "price": 70000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 185760071320,
+        "label": "Cumi Kecil 500gr",
+        "price": 50000,
+        "available": true,
+        "stock": 100
       },
       {
         "id": 185760071318,
         "label": "Cumi Jumbo 500gr",
         "price": 100000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 185760071315,
+        "label": "Cumi Balakutak 500gr",
+        "price": 55000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 185760071321,
+        "label": "Cumi Sedang 1Kg",
+        "price": 120000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 185760071317,
+        "label": "Cumi Sedang 500gr",
+        "price": 65000,
+        "available": true,
+        "stock": 100
       }
     ]
   },
@@ -1180,7 +1358,8 @@
         "id": 252764923159,
         "label": "Standar",
         "price": 80000,
-        "available": true
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1195,7 +1374,8 @@
         "id": 247769218055,
         "label": "Standar",
         "price": 50000,
-        "available": true
+        "available": true,
+        "stock": 1
       }
     ]
   },
@@ -1207,52 +1387,60 @@
     "private": false,
     "variants": [
       {
-        "id": 129250413157,
-        "label": "Kecil 500gr",
-        "price": 60000,
-        "available": true
+        "id": 129250413154,
+        "label": "Besar 1Kg",
+        "price": 120000,
+        "available": true,
+        "stock": 10
       },
       {
         "id": 129250413155,
         "label": "Sedang 500gr",
         "price": 70000,
-        "available": true
-      },
-      {
-        "id": 129250413159,
-        "label": "Semi Jumbo 500gr",
-        "price": 80000,
-        "available": true
-      },
-      {
-        "id": 129250413153,
-        "label": "Besar 500gr",
-        "price": 80000,
-        "available": true
-      },
-      {
-        "id": 129250413158,
-        "label": "Kecil 1Kg",
-        "price": 100000,
-        "available": true
-      },
-      {
-        "id": 129250413154,
-        "label": "Besar 1Kg",
-        "price": 120000,
-        "available": true
+        "available": true,
+        "stock": 10
       },
       {
         "id": 129250413156,
         "label": "Sedang 1KG",
         "price": 130000,
-        "available": true
+        "available": true,
+        "stock": 10
+      },
+      {
+        "id": 129250413157,
+        "label": "Kecil 500gr",
+        "price": 60000,
+        "available": true,
+        "stock": 10
+      },
+      {
+        "id": 129250413158,
+        "label": "Kecil 1Kg",
+        "price": 100000,
+        "available": true,
+        "stock": 100
+      },
+      {
+        "id": 129250413159,
+        "label": "Semi Jumbo 500gr",
+        "price": 80000,
+        "available": true,
+        "stock": 10
       },
       {
         "id": 129250413160,
         "label": "Semi Jumbo 1 KG",
         "price": 150000,
-        "available": true
+        "available": true,
+        "stock": 10
+      },
+      {
+        "id": 129250413153,
+        "label": "Besar 500gr",
+        "price": 80000,
+        "available": true,
+        "stock": 10
       }
     ]
   },
@@ -1267,7 +1455,8 @@
         "id": 390023450974,
         "label": "Standar",
         "price": 90000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1279,16 +1468,18 @@
     "private": false,
     "variants": [
       {
-        "id": 247929928634,
-        "label": "500 gr",
-        "price": 45000,
-        "available": false
-      },
-      {
         "id": 247929928635,
         "label": "1 kg",
         "price": 85000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 247929928634,
+        "label": "500 gr",
+        "price": 45000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1300,40 +1491,46 @@
     "private": false,
     "variants": [
       {
-        "id": 69898410013,
-        "label": "500 gr,28-30/kg",
-        "price": 56000,
-        "available": true
+        "id": 282993159914,
+        "label": "500 gr,Sotong/Balakutak",
+        "price": 27900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 282993159916,
+        "label": "1 kg,Sotong/Balakutak",
+        "price": 53900,
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 282993159913,
+        "label": "500 gr,Besar Tinta",
+        "price": 59900,
+        "available": false,
+        "stock": 0
       },
       {
         "id": 69898410014,
-        "label": "1 kg,28-30/kg",
+        "label": "1 kg,Sedang",
         "price": 105000,
-        "available": true
+        "available": false,
+        "stock": 0
       },
       {
-        "id": 215961205411,
-        "label": "500 gr,24-26/kg",
-        "price": 100000,
-        "available": false
+        "id": 282993159915,
+        "label": "1 kg,Besar Tinta",
+        "price": 118900,
+        "available": false,
+        "stock": 0
       },
       {
-        "id": 215961205410,
-        "label": "500 gr,30-45/kg",
-        "price": 150000,
-        "available": false
-      },
-      {
-        "id": 215961205409,
-        "label": "1 kg,24-26/kg",
-        "price": 200000,
-        "available": false
-      },
-      {
-        "id": 215961205408,
-        "label": "1 kg,30-45/kg",
-        "price": 300000,
-        "available": false
+        "id": 69898410013,
+        "label": "500 gr,Sedang",
+        "price": 56000,
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1345,16 +1542,18 @@
     "private": false,
     "variants": [
       {
-        "id": 248458306606,
-        "label": "Sebelah",
-        "price": 35000,
-        "available": true
-      },
-      {
         "id": 248458306607,
         "label": "Utuh",
         "price": 65000,
-        "available": false
+        "available": false,
+        "stock": 0
+      },
+      {
+        "id": 248458306606,
+        "label": "Sebelah",
+        "price": 35000,
+        "available": true,
+        "stock": 8
       }
     ]
   },
@@ -1369,7 +1568,8 @@
         "id": 243090000256,
         "label": "Resto",
         "price": 1000000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1384,7 +1584,8 @@
         "id": 247769279807,
         "label": "Standar",
         "price": 150000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   },
@@ -1399,7 +1600,8 @@
         "id": 159242951773,
         "label": "Standar",
         "price": 45000,
-        "available": false
+        "available": false,
+        "stock": 0
       }
     ]
   }

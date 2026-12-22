@@ -6,3 +6,13 @@ dist/
 storage/*.sqlite*
 public/media/
 src/db.generated.json
+
+.env*
+!.env.example
+storage/
+.cms-dist/
+dist-ssr/
+
+*.private.sql
+
+cms-admin/

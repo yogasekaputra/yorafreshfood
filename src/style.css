@@ -1,3 +1,4 @@
+@tailwind utilities;
 :root{--ink:#08384a;--sea:#006d65;--foam:#e3f3ef;--accent:#bc3c1f;--line:#c3d7d3;--gap:24px;--pad:clamp(48px,6vw,96px);--title:'Plus Jakarta Sans Variable',sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:#fffef9;color:var(--ink);font:16px/1.6 'Inter Variable',sans-serif}
@@ -169,7 +170,7 @@ summary{display:flex;justify-content:space-between;gap:12px}
 body{background:white}
 html{scroll-padding-top:94px}
 header{display:block;position:sticky;top:0;background:white;z-index:5;padding:0;box-shadow:0 1px 0 #083d6012}
-.mast{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 0;gap:10px}
+.mast{padding:16px 0;gap:10px}
 .btn,.ocean .btn{border-radius:10px;background:#c34c00;color:white}
 .btn:hover,.ocean .btn:hover{color:white;background:#9b3b00}
 .ocean,.featured{background:#ddf1ff;color:var(--ink)}
@@ -245,3 +246,5 @@ li:nth-child(even) .reviewer span{background:#ffe3cf;color:#903500}
 .store-list small{font-size:11px}
 .markets h2{text-align:center}
 }
+
+.mast .brand img{display:block;width:76px;height:auto}.mast:has(.brand img){padding-block:2px}

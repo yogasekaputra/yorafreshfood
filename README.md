@@ -1,25 +1,26 @@
 # Yora Fresh Food
 
-Aplikasi menggunakan React 19, TypeScript, dan Vite dengan prarender HTML untuk `/` dan `/katalog/`. Gunakan Node.js 24 dan jalankan `npm ci`, lalu `npm run dev`. Perintah `npm run build` menghasilkan situs statis di `dist/`. Unggah hanya isi folder itu ke hosting.
+Situs React 18, JSX, Tailwind CSS, Lucide dan Vite 7. Express merender katalog dari MySQL 8 dengan React di server. Muat ulang halaman setelah mengubah foto, harga atau stok. SQLite hanya dipakai untuk impor lama.
 
-Sumber katalog adalah ekspor Master Product Yora Fresh Food. Instal openpyxl dan jalankan `python scripts/import.py "/lokasi/master.xlsx"` dari akar proyek sebelum inisialisasi database pertama. Judul singkat dan kategori dipetakan berdasarkan urutan ID yang diverifikasi saat impor. Perbarui pemetaan ketika daftar produk berubah. Data stok berupa status pada saat ekspor. Entri etalase grosir khusus dikecualikan dari katalog. CSV di assets hanya indeks lama dari percakapan.
+## Lokal
 
-Simpan foto tanpa bingkai di public/foto/ dengan nama ID produk diikuti .webp lalu bangun ulang. Tanpa foto lokal, beranda menggunakan ilustrasi dan katalog menampilkan daftar harga tanpa foto. PNG, JPG dan JPEG juga didukung.
+Gunakan Node.js 22.13+ dan npm ci. Salin .env.example ke .env hanya jika belum ada. Sediakan database MySQL khusus Yora dengan izin terbatas sesuai database/README.md. Atur DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD. DB_PUBLIC_KEY dapat menunjuk ke berkas kunci publik tepercaya untuk autentikasi MySQL lokal.
 
-## Database dan pengelola lokal
+Pada komputer Windows yang sudah disiapkan, MySQL portabel berada di storage/mysql-local dan memakai port 34306. Jika MySQL belum berjalan, jalankan ./scripts/mysql-local.ps1 dari PowerShell. Folder ini tidak ada di Git. Jangan menjalankan dua proses pada direktori data yang sama.
 
-Gunakan Node.js 24 dan jalankan `npm ci`, lalu `npm run admin`. Buka http://127.0.0.1:4322 di komputer yang sama. Pilih produk sumber dan varian untuk mengubah harga, status ketersediaan atau foto. Simpan foto produk sebagai gambar umum atau pilih foto khusus varian. Pengelola ini hanya untuk komputer lokal. Jangan memublikasikan port admin.
+1. Impor SQL final ke database kosong sesuai [panduan MySQL](database/README.md). Aplikasi tidak membuat tabel otomatis. SQLite lama hanya untuk arsip.
+2. Jalankan npm test untuk build dan pengujian, lalu npm start. Untuk mengembangkan situs gunakan npm run dev sebagai pengganti npm start.
+3. Buka http://127.0.0.1:5173/ atau /katalog/.
+4. npm run test:local memeriksa halaman publik dan memastikan rute admin tidak aktif.
 
-Database `storage/yora.sqlite` dibuat dari `src/master.json` saat pertama kali dijalankan. Setelah itu perubahan master tidak otomatis menimpa database. Simpan cadangan file SQLite setelah menghentikan admin. File tersebut memuat data privat dan foto asli, sehingga tidak disertakan di Git atau di situs publik. Gunakan salinan database terbaru di mesin build. Tanpa salinan ini, build baru menggunakan data awal.
+## Hosting Node.js
 
-Jalankan `npm run build` setelah mengubah data. Publikasikan hanya folder `dist`. Untuk udang, katalog menggabungkan produk sumber dan memprioritaskan harga terendah yang tersedia untuk jenis, ukuran dan berat yang sama.
+Gunakan branch main dan entry server/index.js. Instal dengan npm ci, jalankan npm run build lalu npm start. Jangan publikasikan folder proyek atau menggunakan branch statis lama. Gunakan NODE_ENV=production dan APP_ORIGIN sesuai domain HTTPS. Teruskan header Host asli dan atur PORT melalui hosting. Jangan unggah .env atau storage.
 
-## Pemeriksaan dan hosting
+## Katalog dan testimoni
 
-Jalankan `npm test` untuk memeriksa tipe, membuat situs, dan memeriksa hasil publik. Gunakan `npm run preview` untuk menguji hasil build. Aktifkan HTTPS. Jika hosting tidak mendukung berkas `_headers`, terapkan aturan di `public/_headers` melalui konfigurasi hosting. Folder `docs/preview` berisi pratinjau lama sebelum migrasi React.
+Gunakan [panduan impor dan pemulihan](database/README.md). Data MySQL menjadi sumber situs yang dijalankan dengan npm start. Build statis memakai snapshot publik tanpa identitas pembeli.
 
-Admin lokal menggunakan Node.js dan hanya boleh dijalankan pada komputer pribadi tepercaya. Tidak ada login multi-pengguna. Jangan membuka akses jaringan ke admin atau server pengembangan. Arsip sumber mencakup data internal. Bagikan hanya hasil build publik.
+## Beranda dan katalog
 
-## Hostinger
-
-Pilih cabang `hostinger` di hPanel untuk situs statis. Cabang ini berisi hasil build yang siap dipasang di direktori web kosong. Cabang `main` berisi kode sumber dan alat lokal. Setelah mengubah katalog, jalankan `npm test` dan perbarui cabang `hostinger` dengan isi `dist/` termasuk `.htaccess`.
+Beranda menampilkan sepuluh produk dengan jumlah terjual tertinggi menurut src/data/shopeeSales.json, dari 37 ID pada salinan halaman Produk Yora Fresh Food Shopee. Angka 2RB+ dan 1RB+ dicatat sebagai batas bawah. Katalog lengkap ada di /katalog/. Keranjang menyimpan ID dan jumlah dalam tab, harga dibaca kembali dari katalog. Admin mengonfirmasi ketersediaan melalui WhatsApp. Carousel menampilkan maksimal sepuluh ulasan bintang lima yang disetujui berdasarkan waktu terbaru. Satu cuplikan berlabel berasal dari halaman 57 ekspor Seller Centre.

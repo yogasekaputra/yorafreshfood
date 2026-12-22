@@ -1,0 +1,26 @@
+{
+  "whatsapp": "6287887485747",
+  "brand": "Yora Fresh Food",
+  "navigation": [
+    [
+      "/",
+      "Beranda"
+    ],
+    [
+      "/katalog/",
+      "Katalog"
+    ],
+    [
+      "/#tentang",
+      "Tentang Kami"
+    ],
+    [
+      "/#bisnis",
+      "Layanan"
+    ],
+    [
+      "/#pesan",
+      "Cara Pesan"
+    ]
+  ]
+}

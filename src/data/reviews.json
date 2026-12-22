@@ -1,0 +1,137 @@
+{
+  "reviews": [
+    {
+      "id": 570001,
+      "product_id": 29528806485,
+      "rating": 5,
+      "comment": "Mantap, insyaallah langganan",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570002,
+      "product_id": 29078044417,
+      "rating": 5,
+      "comment": "Ukuran udang sesuai, pas untuk makan di rumah",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570003,
+      "product_id": 27978044411,
+      "rating": 5,
+      "comment": "Kesegaran:Fresh\nKebersihan:Bagus",
+      "truncated": true,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570004,
+      "product_id": 27877979817,
+      "rating": 5,
+      "comment": "Recommended seller, salmonnya fresh packing vacuum",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570005,
+      "product_id": 26728877848,
+      "rating": 5,
+      "comment": "Mantap udah gaada duri, berat netto. Bisa jadi langganan nih",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570006,
+      "product_id": 25792071576,
+      "rating": 5,
+      "comment": "Ukuran potongan salmonnya pas, barang fresh",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570007,
+      "product_id": 25492100600,
+      "rating": 5,
+      "comment": "Produk fresh udah bisa instan juga, bisa langganan",
+      "truncated": false,
+      "date": "2025-03-13"
+    },
+    {
+      "id": 570011,
+      "product_id": 26578050228,
+      "rating": 5,
+      "comment": "Udah langganan 3x beli. Semua produknya okee. Fresh dari Muara Angke 🫶🫶",
+      "truncated": false,
+      "date": "2025-03-11"
+    },
+    {
+      "id": 570012,
+      "product_id": 24442100687,
+      "rating": 5,
+      "comment": "Kepala salmon fresh bgt. Pengiriman juga gercep makasihhh yaaaa",
+      "truncated": false,
+      "date": "2025-03-11"
+    },
+    {
+      "id": 570015,
+      "product_id": 27928043623,
+      "rating": 5,
+      "comment": "Ikan nya fresh, packaging rapi bisa langsung masuk freezer tanpa wadahin ulang.\nOrder malem, pagi2 udh sampai.. thanks seller",
+      "truncated": false,
+      "date": "2025-03-09"
+    }
+  ],
+  "distribution": {
+    "1": 0,
+    "2": 2,
+    "3": 9,
+    "4": 15,
+    "5": 1109
+  },
+  "total": 1135,
+  "store": {
+    "name": "Yora fresh food",
+    "username": "yorafreshfood",
+    "shop_id": "1460508745",
+    "location": "Kab. Bekasi",
+    "operations": {
+      "jam": "08.00–20.00 setiap hari",
+      "batasInstan": "18.00",
+      "batasSameDay": "15.00",
+      "catatan": "Dikutip sebagai informasi penjual pada listing tertentu. Berlaku sesuai ketersediaan layanan."
+    },
+    "marketplaces": {
+      "Shopee": "https://shopee.co.id/yorafreshfood",
+      "Tokopedia": "",
+      "Bukalapak": "",
+      "Blibli": "",
+      "Lazada": ""
+    },
+    "site": {
+      "whatsapp": "6287887485747",
+      "brand": "Yora Fresh Food",
+      "navigation": [
+        [
+          "/",
+          "Beranda"
+        ],
+        [
+          "/katalog/",
+          "Katalog"
+        ],
+        [
+          "/#tentang",
+          "Tentang Kami"
+        ],
+        [
+          "/#bisnis",
+          "Layanan"
+        ],
+        [
+          "/#pesan",
+          "Cara Pesan"
+        ]
+      ]
+    }
+  }
+}
