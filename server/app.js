@@ -1,3 +1,4 @@
+import { articles, articleTemplate } from "./article.js";
 import { testimonials } from "./public-data.js";
 import { createServer } from "node:http";
 import express from "express";
@@ -56,9 +57,18 @@ main.get("/api/testimonials", async (req, res) =>
   res.json(await testimonials(db)),
 );
 main.get("/api/catalog", async (req, res) => res.json(await catalog(db)));
-main.get("/katalog", (req, res, next) =>
-  req.path === "/katalog" ? res.redirect("/katalog/") : next(),
+main.get(["/katalog", "/blog"], (req, res, next) =>
+  !req.path.endsWith("/") ? res.redirect(req.path + "/") : next(),
 );
+main.get("/blog/:slug", async (req, res, next) => {
+  if (req.params.slug === "index.html") return next();
+  const post = articles.get(req.params.slug);
+  if (!post) return res.sendStatus(404);
+  if (!req.path.endsWith("/"))
+    return res.redirect(301, "/blog/" + post.slug + "/");
+  res.locals.post = post;
+  next();
+});
 const dev = local && process.argv.includes("--dev");
 const http = createServer();
 if (dev) {
@@ -82,7 +92,19 @@ if (dev) {
       appType: "custom",
     }),
   );
-  main.get(["/", "/katalog/"], async (req, res) =>
+  main.get("/blog/:slug/", async (req, res, next) => {
+    if (!res.locals.post) return next();
+    res.send(
+      await vite.transformIndexHtml(
+        req.path,
+        articleTemplate(
+          readFileSync("blog/index.html", "utf8"),
+          res.locals.post,
+        ),
+      ),
+    );
+  });
+  main.get(["/", "/katalog/", "/blog/"], async (req, res) =>
     res.send(
       await vite.transformIndexHtml(
         req.path,
@@ -93,19 +115,46 @@ if (dev) {
   main.use(vite.middlewares);
 } else {
   const { render } = await import("../dist-ssr/render.js");
+  main.get("/blog/:slug/", async (req, res, next) => {
+    if (!res.locals.post) return next();
+    res.send(
+      render(
+        articleTemplate(
+          readFileSync("dist-ssr/blog.html", "utf8"),
+          res.locals.post,
+        ),
+        await catalog(db),
+        false,
+        await testimonials(db),
+      ),
+    );
+  });
   main.get(
-    ["/", "/index.html", "/katalog/", "/katalog/index.html"],
+    [
+      "/",
+      "/index.html",
+      "/katalog/",
+      "/katalog/index.html",
+      "/blog/",
+      "/blog/index.html",
+    ],
     async (req, res) => {
       const page = req.path.startsWith("/katalog");
       res.send(
         render(
           readFileSync(
-            "dist-ssr/" + (page ? "catalog" : "home") + ".html",
+            "dist-ssr/" +
+              (req.path.startsWith("/blog")
+                ? "blog"
+                : page
+                  ? "catalog"
+                  : "home") +
+              ".html",
             "utf8",
           ),
           await catalog(db),
           page,
-          page ? null : await testimonials(db),
+          await testimonials(db),
         ),
       );
     },

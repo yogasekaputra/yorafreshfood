@@ -1,3 +1,4 @@
+import { articles, articleTemplate } from "../server/article.js";
 import { readFileSync, writeFileSync, copyFileSync, mkdirSync } from "node:fs";
 import { render } from "../dist-ssr/render.js";
 import { publicProducts, master } from "../server/database.js";
@@ -18,16 +19,30 @@ const products = publicProducts(master()).map((p) => {
     })),
   };
 });
-for (const path of ["", "katalog/"]) {
+for (const path of ["", "katalog/", "blog/"]) {
   const file = "dist/" + path + "index.html";
   const template = readFileSync(file, "utf8").replace(
     "<head>",
     `<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">`,
   );
-  writeFileSync("dist-ssr/" + (path ? "catalog" : "home") + ".html", template);
+  writeFileSync(
+    "dist-ssr/" +
+      (path === "blog/" ? "blog" : path ? "catalog" : "home") +
+      ".html",
+    template,
+  );
+  if (path === "blog/")
+    for (const post of articles.values()) {
+      const dir = "dist/blog/" + post.slug;
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(
+        dir + "/index.html",
+        render(articleTemplate(template, post), products, false, feedback),
+      );
+    }
   writeFileSync(
     file,
-    render(template, products, !!path, path ? null : feedback),
+    render(template, products, path === "katalog/", feedback),
   );
 }
 for (const file of [

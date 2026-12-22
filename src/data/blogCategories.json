@@ -1,0 +1,78 @@
+[
+  {
+    "id": "resep",
+    "title": "Resep"
+  },
+  {
+    "id": "tips-dapur",
+    "title": "Tips & Trik Dapur",
+    "articles": [
+      [
+        "Cek kesegaran saat memilih ikan",
+        "Apa yang perlu ditanyakan sebelum membeli ikan segar atau beku?",
+        "Tanyakan apakah ikan dijual segar atau beku dan kapan ikan dikemas. Jika membeli daring, minta foto kemasan yang memperlihatkan label dan kondisi produk saat ini.",
+        "Saat pesanan tiba, cocokkan jenis ikan dan tanggal pada label dengan informasi dari penjual. Catat jika ada kemasan yang bocor atau rusak dan hubungi penjual."
+      ],
+      [
+        "Cara membersihkan udang untuk tumisan",
+        "Siapkan udang kupas dengan belahan tipis di punggung.",
+        "Lepas kepala dan kaki, lalu kupas kulit mulai dari sisi perut. Sisakan ekor jika ingin udang mudah dipegang saat disajikan.",
+        "Buat sayatan dangkal di sepanjang punggung. Angkat saluran gelap dengan ujung tusuk gigi, lalu tepuk udang dengan tisu dapur agar bumbu lebih mudah menempel."
+      ],
+      [
+        "Menata freezer per porsi masak",
+        "Temukan bahan untuk satu kali masak tanpa membongkar seluruh isi freezer.",
+        "Kelompokkan kemasan berdasarkan jenis bahan. Beri label nama, berat, dan tanggal pembelian di sisi yang terlihat saat laci dibuka.",
+        "Letakkan kemasan lama di depan dan catat jumlah porsi yang tersisa. Ikuti petunjuk suhu dan masa simpan pada label masing-masing produk."
+      ]
+    ]
+  },
+  {
+    "id": "panduan-produk",
+    "title": "Panduan Produk",
+    "articles": [
+      [
+        "Arti ukuran udang 90–100",
+        "Angka pada nama udang Vaname Yora membantu Anda memperkirakan jumlah ekor dalam satu kemasan.",
+        "Untuk Vaname 90–100 ekor per kilogram, kemasan 500 gram berisi sekitar 45–50 ekor. Vaname 50–60 ekor per kilogram berisi sekitar 25–30 ekor untuk berat yang sama.",
+        "Jika ingin membagi udang merata ke beberapa porsi, pilih berdasarkan perkiraan jumlah ekor. Periksa juga apakah produk dijual utuh atau sudah dikupas."
+      ],
+      [
+        "Ikan utuh, fillet, atau potong?",
+        "Pilih bentuk ikan sesuai hidangan dan waktu persiapan.",
+        "Ikan utuh cocok untuk disajikan di tengah meja. Fillet mudah dibagi menjadi porsi individual untuk dori kukus atau ikan panir.",
+        "Untuk sup atau gulai, pilih ikan potong. Cek keterangan kulit, duri, dan bumbu sebelum menentukan varian."
+      ]
+    ]
+  },
+  {
+    "id": "gizi-keluarga",
+    "title": "Gizi & Keluarga",
+    "articles": [
+      [
+        "Satu lauk untuk dua selera",
+        "Susun menu keluarga dengan bahan dasar yang sama dan bumbu terpisah.",
+        "Untuk makan malam, padukan dori kukus sebagai lauk dengan nasi, tumis buncis, dan potongan pepaya. Sajikan sambal di wadah terpisah agar tiap orang bisa menyesuaikan rasa.",
+        "Saat menyusun daftar belanja mingguan, catat lauk, sayur, dan buah yang disukai keluarga. Ganti satu bahan setiap kali memasak agar menu lebih beragam."
+      ]
+    ]
+  },
+  {
+    "id": "usaha-grosir",
+    "title": "Info Usaha & Grosir",
+    "articles": [
+      [
+        "Menghitung kebutuhan bahan untuk katering",
+        "Mulai dari jumlah pesanan dan berat bahan per porsi.",
+        "Misalnya, 40 kotak makan dengan 75 gram fillet mentah per kotak memerlukan 3 kilogram fillet. Jika satu kemasan berisi 500 gram, siapkan enam kemasan.",
+        "Jika target porsi memakai berat matang, timbang hasil satu kali uji masak untuk mengetahui kebutuhan bahan mentah."
+      ],
+      [
+        "Cara meminta penawaran grosir",
+        "Siapkan spesifikasi bahan agar admin bisa menghitung penawaran yang sesuai.",
+        "Tuliskan nama produk, ukuran, berat total, dan frekuensi pembelian. Sertakan wilayah pengiriman dan tanggal bahan harus tiba.",
+        "Contoh pesan untuk admin: “Saya perlu 5 kg udang Vaname 60–80 setiap Senin untuk katering di Cikarang. Berapa harga per kg dan biaya pengirimannya?”"
+      ]
+    ]
+  }
+]

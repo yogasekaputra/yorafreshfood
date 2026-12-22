@@ -1,21 +1,22 @@
+import { fishListing } from "./fishProducts";
+import { categories } from "./productGroups";
 import { useState, useEffect } from "react";
 import { Grid } from "./Shop";
 export function Catalog({ items, open }) {
   const [query, setQuery] = useState(""),
     [group, setGroup] = useState("Semua");
-  const groups = [
-    "Semua",
-    "Seafood",
-    "Daging Sapi",
-    "Unggas/Ayam",
-    "Pelengkap",
-  ].filter((g) => g === "Semua" || items.some((p) => p.group === g));
-  const sortedItems = [...items].sort((a, b) =>
-    groups.indexOf(a.group) - groups.indexOf(b.group)
-  );
+  const groups = ["Semua", ...categories];
+  const rank = (p) =>
+    groups.includes(p.group) ? groups.indexOf(p.group) : groups.length;
+  const sortedItems = [...items].sort((a, b) => rank(a) - rank(b));
   useEffect(() => {
     const q = new URLSearchParams(location.search);
-    if (q.get("kategori")) setQuery(q.get("kategori"));
+    const key =
+      Number(q.get("produk")) === fishListing
+        ? "Ikan Fillet & Potong"
+        : q.get("kategori");
+    if (categories.includes(key)) setGroup(key);
+    else if (key) setQuery(key);
   }, []);
   return (
     <section id="katalog" className="py-8 sm:py-12">

@@ -6,7 +6,13 @@ export function render(template, products, catalogPage, feedback) {
     "\\u003c",
   );
   const content = renderToString(
-    <Page feedback={feedback} products={products} catalogPage={catalogPage} />,
+    <Page
+      slug={template.match(/data-slug="([^"]+)"/)?.[1]}
+      blogPage={template.includes('data-page="blog"')}
+      feedback={feedback}
+      products={products}
+      catalogPage={catalogPage}
+    />,
   );
   return template.replace(
     "</div>",

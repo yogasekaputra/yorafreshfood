@@ -1,3 +1,4 @@
+import { splitFish, fishListing } from "../src/fishProducts.js";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { master } from "../server/database.js";
@@ -89,3 +90,24 @@ assert(
 
 for (const page of [html, readFileSync("dist/katalog/index.html", "utf8")])
   assert.doesNotMatch(page, /"(?:stock|available)"\s*:|stok habis|\(habis\)/i);
+
+const ratings = read("src/data/shopeeRatings.json");
+assert.deepEqual(
+  Object.keys(ratings),
+  Object.keys(read("src/data/shopeeSales.json")),
+);
+assert(Object.values(ratings).every((n) => n > 0 && n <= 5));
+assert.equal((html.match(/Best Seller/g) || []).length, 10);
+
+const mixedFish = products.find((p) => p.id === fishListing);
+const separateFish = splitFish(mixedFish);
+assert.equal(separateFish.length, 10);
+assert.equal(new Set(separateFish.map((p) => p.id)).size, 10);
+for (const p of separateFish) {
+  assert.equal(p.variants.length, 1);
+  assert.equal(p.id, p.variants[0].id);
+  assert.equal(
+    p.variants[0].price,
+    mixedFish.variants.find((v) => v.id === p.id).price,
+  );
+}

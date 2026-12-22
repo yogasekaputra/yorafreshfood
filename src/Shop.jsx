@@ -1,14 +1,51 @@
+import { splitFish } from "./fishProducts";
+import { ProductInfo } from "./ProductInfo";
+import { productGroup } from "./productGroups";
+import sales from "./data/shopeeSales.json";
+import ratings from "./data/shopeeRatings.json";
 import { Carousel } from "./Carousel";
 import { useEffect, useState, useRef } from "react";
-import {
-  X,
-  ChevronRight,
-  Plus,
-  Minus,
-  Trash2,
-  ChevronDown,
-} from "lucide-react";
+import { X, Star, Plus, Minus, Trash2 } from "lucide-react";
 import { price, wa } from "./store";
+
+function ShopeeStats({ item, compact = false }) {
+  const id = item.listingId || item.id;
+  const sold = sales[id],
+    rating = ratings[id];
+  return (
+    <span
+      className={
+        compact
+          ? "food-stats"
+          : "flex items-center flex-wrap gap-2 text-xs text-muted"
+      }
+    >
+      <span className="inline-flex items-center gap-1 rounded-md bg-amber-50 px-1.5 py-1 text-amber-900">
+        <Star
+          aria-hidden="true"
+          size={14}
+          className="text-amber-500"
+          fill="currentColor"
+        />
+        <span className="sr-only">Rating </span>
+        {rating?.toFixed(1) ?? "\u2014"}
+      </span>
+      <span>
+        {sold == null
+          ? "\u2014"
+          : sold.toLocaleString("id-ID") + (sold >= 1000 ? "+" : "")}{" "}
+        terjual
+      </span>
+      {!compact && <span aria-hidden="true">&bull;</span>}
+      <span className={compact ? "sr-only" : "text-navy font-semibold"}>
+        {item.listingId ? "Shopee (gabungan)" : "Shopee"}
+      </span>
+      {compact && item.listingId && (
+        <span className="food-source">Gabungan</span>
+      )}
+    </span>
+  );
+}
 
 const primary =
   "rounded-xl bg-coral hover:bg-coral-hover text-white font-semibold text-sm px-5 py-3 transition-colors";
@@ -17,10 +54,11 @@ const secondary =
 const field =
   "w-full rounded-xl border border-gray-200 bg-slate-50 p-3 text-sm mt-1";
 export function prepare(products) {
-  return products.map((p) => {
+  return products.flatMap(splitFish).map((p) => {
     const variants = [...p.variants].sort((a, b) => a.price - b.price);
     return {
       ...p,
+      group: p.listingId ? "Ikan Fillet & Potong" : productGroup(p),
       variants,
       cover: p.photo || p.cover || variants[0].photo,
       thumb: p.photo?.startsWith("/media/")
@@ -28,6 +66,37 @@ export function prepare(products) {
         : p.thumb || variants[0].photo,
     };
   });
+}
+function ProductCard({ item, open }) {
+  const from = item.variants[0];
+  return (
+    <button
+      type="button"
+      data-product={item.id}
+      className="food-card"
+      onClick={() => open(item)}
+    >
+      <img loading="lazy" src={item.cover || item.thumb} alt="" />
+      <span className="food-info">
+        <span className="food-title" title={item.title}>
+          {item.bestSeller && (
+            <span className="food-badge">
+              <Star size={11} fill="currentColor" aria-hidden="true" />
+              Best Seller
+            </span>
+          )}
+          {item.title}
+        </span>
+        <span className="food-price">
+          {item.variants.at(-1).price > from.price && (
+            <span className="sr-only">Mulai dari </span>
+          )}
+          {price(from.price)}
+        </span>
+        <ShopeeStats item={item} compact />
+      </span>
+    </button>
+  );
 }
 export function Grid({
   products,
@@ -41,47 +110,20 @@ export function Grid({
   const items = products.filter(
     (p) =>
       (group === "Semua" || p.group === group) &&
-      [p.title, p.category, p.original, ...p.variants.map((v) => v.label)]
+      [
+        p.title,
+        p.group,
+        p.category,
+        p.original,
+        ...p.variants.map((v) => v.label),
+      ]
         .join(" ")
         .toLowerCase()
         .includes(query.trim().toLowerCase()),
   );
-  const cards = items.slice(0, limit).map((p) => {
-    const v = p.variants[0];
-    return (
-      <button
-        key={p.id}
-        data-product={p.id}
-        onClick={() => open(p)}
-        className="flex flex-col text-left group bg-white rounded-2xl border border-aqua-soft hover:border-aqua overflow-hidden transition-shadow hover:shadow-lg"
-      >
-        <div className="relative aspect-square w-full overflow-hidden bg-aqua-soft">
-          {p.thumb && (
-            <img
-              loading="lazy"
-              src={p.thumb}
-              alt={p.title}
-              className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-            />
-          )}
-        </div>
-        <div className="flex flex-col p-4 sm:p-5 gap-2 flex-1 w-full">
-          <strong className="text-navy leading-snug">{p.title}</strong>
-          <div className="mt-auto pt-2 flex justify-between items-end gap-2">
-            <div>
-              {p.variants.length > 1 && (
-                <span className="block text-xs text-muted">Mulai dari</span>
-              )}
-              <strong className="text-coral text-lg">{price(v.price)}</strong>
-            </div>
-            <span className="rounded-xl p-3 bg-aqua-soft text-navy group-hover:bg-navy group-hover:text-white">
-              <ChevronRight size={18} />
-            </span>
-          </div>
-        </div>
-      </button>
-    );
-  });
+  const cards = items
+    .slice(0, limit)
+    .map((p) => <ProductCard key={p.id} item={p} open={open} />);
   if (featured)
     return (
       <Carousel id="product-grid" label="Produk" delay={4300}>
@@ -99,7 +141,7 @@ export function Grid({
       )}
       <div
         id="product-grid"
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
+        className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"
       >
         {cards}
       </div>
@@ -113,7 +155,7 @@ export function Grid({
     </>
   );
 }
-function Modal({ title, close, children, drawer = false }) {
+function Modal({ title, close, children, drawer = false, product = false }) {
   const ref = useRef();
   useEffect(() => {
     const el = ref.current;
@@ -131,12 +173,20 @@ function Modal({ title, close, children, drawer = false }) {
       className={
         drawer
           ? "ml-auto mr-0 my-0 max-h-none h-dvh max-w-full w-[440px]"
-          : "rounded-3xl max-w-[94vw] w-[850px] max-h-[92dvh]"
+          : product
+            ? "rounded-3xl max-w-[94vw] w-[960px] max-h-[92dvh] shadow-xl"
+            : "rounded-3xl max-w-[94vw] w-[850px] max-h-[92dvh]"
       }
     >
-      <div className="p-5 sm:p-7 space-y-5 min-h-full">
-        <div className="flex justify-between items-center gap-3">
-          <h2 className="font-extrabold text-xl">{title}</h2>
+      <div className={product ? "relative" : "p-5 sm:p-7 space-y-5 min-h-full"}>
+        <div
+          className={
+            product
+              ? "absolute top-3 right-3 z-10"
+              : "flex justify-between items-center gap-3"
+          }
+        >
+          {!product && <h2 className="font-extrabold text-xl">{title}</h2>}
           <button
             aria-label="Tutup"
             className="bg-aqua-soft p-2 rounded-full"
@@ -189,32 +239,32 @@ export function Product({ item: p, add, close }) {
     ),
   ];
   return (
-    <Modal title={p.title} close={close}>
-      <div className="grid sm:grid-cols-2 gap-6">
-        <div className="min-w-0">
+    <Modal product title={p.title} close={close}>
+      <div className="grid md:grid-cols-[5fr_7fr]">
+        <div className="min-w-0 bg-slate-50 p-4 md:p-5 md:border-r border-aqua-soft">
           {photo && (
             <img
-              className="rounded-2xl w-full aspect-square object-contain bg-aqua-soft max-h-[42vh]"
+              className="rounded-2xl w-full aspect-square object-contain bg-aqua-soft max-h-[32vh] md:max-h-[50vh]"
               src={preview || photo}
               alt={p.title}
             />
           )}
           {photos.length > 1 && (
-            <div className="flex gap-2 overflow-auto py-3">
+            <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] pt-3 pb-1">
               {photos.map((src, i) => (
                 <button
                   key={src}
                   aria-label={"Foto " + (i + 1)}
                   onClick={() => setPreview(src)}
                   className={
-                    "rounded-lg border-2 shrink-0 overflow-hidden " +
+                    "rounded-lg border-2 shrink-0 overflow-hidden w-14 md:w-[23%] aspect-square " +
                     ((preview || photo) === src
                       ? "border-coral"
                       : "border-transparent")
                   }
                 >
                   <img
-                    className="w-14 h-14 object-contain"
+                    className="w-full h-full object-contain"
                     src={src}
                     alt=""
                     loading="lazy"
@@ -224,52 +274,77 @@ export function Product({ item: p, add, close }) {
             </div>
           )}
         </div>
-        <div className="space-y-4 min-w-0">
-          <strong className="text-2xl text-coral">
-            {price(variant.price)}
-          </strong>
-          <p className="text-muted text-sm leading-relaxed whitespace-pre-line break-words max-h-48 overflow-auto">
-            {p.description || p.original}
-          </p>
-          <label className="block font-semibold text-sm">
-            Varian
-            <select
-              className={field}
-              value={variant.id}
-              onChange={(e) => {
-                setVariant(p.variants.find((v) => v.id === +e.target.value));
-                setPreview("");
-                change(1);
-              }}
+        <div className="min-w-0 flex flex-col p-4 md:p-6">
+          <div className="flex flex-wrap items-start justify-between gap-3 md:pr-10">
+            <div className="flex-1 min-w-40">
+              <p className="text-xs font-bold uppercase text-teal-700 mb-1">
+                Kategori {p.group}
+              </p>
+              <h2 className="font-extrabold text-xl sm:text-2xl leading-tight">
+                {p.title}
+              </h2>
+            </div>
+            <div className="text-right">
+              <strong className="text-2xl font-extrabold text-coral">
+                {price(variant.price)}
+              </strong>
+              {variant.label !== p.title && variant.label !== "Standar" && (
+                <p className="text-sm text-muted">/ {variant.label}</p>
+              )}
+            </div>
+          </div>
+          <div className="mt-2">
+            <ShopeeStats item={p} />
+          </div>
+          <ProductInfo item={p} variant={variant} />
+          {p.variants.length > 1 && (
+            <fieldset className="mb-5">
+              <legend className="font-bold text-sm mb-2">Pilih Varian</legend>
+              <div className="grid grid-cols-2 gap-2">
+                {p.variants.map((v) => (
+                  <button
+                    key={v.id}
+                    aria-pressed={v.id === variant.id}
+                    className={
+                      "text-left p-3 text-sm font-bold rounded-xl border-2 " +
+                      (variant.id === v.id
+                        ? "bg-aqua-soft border-navy"
+                        : "border-slate-200 hover:border-coral")
+                    }
+                    onClick={() => {
+                      setVariant(v);
+                      setPreview("");
+                      change(1);
+                    }}
+                  >
+                    {v.label}
+                    <span className="block text-xs text-muted font-normal mt-1">
+                      {p.id === 29978044232
+                        ? v.weight === 500
+                          ? "\u00b145\u201350 ekor"
+                          : "\u00b190\u2013100 ekor"
+                        : price(v.price)}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+          )}
+          <div className="mt-auto pt-3 border-t border-aqua-soft flex gap-2 sm:gap-3">
+            <Qty qty={qty} change={change} />
+            <button
+              className={primary + " flex-1 !px-2"}
+              onClick={() => add({ ...variant, title: p.title, photo, qty })}
             >
-              {p.variants.map((v) => (
-                <option value={v.id} key={v.id}>
-                  {v.label}
-                </option>
-              ))}
-            </select>
-          </label>
-          <p className="text-sm">
-            {variant.weight > 0 && (
-              <span className="block mb-1">
-                Berat pengiriman {variant.weight} g
-              </span>
-            )}
-            Ketersediaan dikonfirmasi admin melalui WhatsApp.
-          </p>
-          <Qty qty={qty} change={change} />
-          <button
-            className={primary + " w-full"}
-            onClick={() => add({ ...variant, title: p.title, photo, qty })}
-          >
-            Tambah ke keranjang
-          </button>
+              + Tambah ke Keranjang
+            </button>
+          </div>
         </div>
       </div>
     </Modal>
   );
 }
-function OrderItems({ cart, setCart }) {
+function OrderItems({ cart, setCart, pickup = false }) {
   const total = cart.reduce((n, v) => n + v.qty * v.price, 0);
   return (
     <>
@@ -282,7 +357,9 @@ function OrderItems({ cart, setCart }) {
           />
           <div className="flex-1">
             <strong>{v.title}</strong>
-            <p className="text-sm text-muted">{v.label}</p>
+            {v.label !== v.title && (
+              <p className="text-sm text-muted">{v.label}</p>
+            )}
             <p className="font-bold text-coral my-2">
               {price(v.price * v.qty)}
             </p>
@@ -306,8 +383,8 @@ function OrderItems({ cart, setCart }) {
         Subtotal <span>{price(total)}</span>
       </p>
       <p className="text-sm text-muted">
-        Admin akan mengonfirmasi ketersediaan produk, ongkir, dan total melalui
-        WhatsApp.
+        Admin akan mengonfirmasi ketersediaan produk,{" "}
+        {pickup ? "waktu pengambilan" : "ongkir"}, dan total melalui WhatsApp.
       </p>
     </>
   );
@@ -346,6 +423,8 @@ export function Cart({ cart, setCart, close }) {
 }
 export function OrderForm({ cart, setCart }) {
   const form = useRef(null);
+  const [shipping, setShipping] = useState("");
+  const pickup = shipping === "Ambil sendiri";
   const [order, setOrder] = useState(null),
     [copied, setCopied] = useState(false);
   const total = cart.reduce((n, v) => n + v.qty * v.price, 0);
@@ -364,8 +443,7 @@ export function OrderForm({ cart, setCart }) {
       ...cart.map(
         (v) =>
           v.title +
-          " / " +
-          v.label +
+          (v.label === v.title ? "" : " / " + v.label) +
           " x" +
           v.qty +
           " = " +
@@ -373,9 +451,13 @@ export function OrderForm({ cart, setCart }) {
       ),
       "Subtotal " + price(total),
       "Nama: " + data.get("name"),
-      "Alamat: " + data.get("address"),
+      "Nomor HP: " + data.get("phone").trim(),
+      "Pengiriman: " + shipping,
+      ...(pickup ? [] : ["Alamat: " + data.get("address").trim()]),
       "Catatan: " + (data.get("note") || "-"),
-      "Mohon konfirmasi ketersediaan produk, ongkir, dan total pesanan.",
+      pickup
+        ? "Mohon konfirmasi ketersediaan produk, waktu pengambilan, dan total pesanan."
+        : "Mohon konfirmasi ketersediaan produk, ongkir, dan total pesanan.",
     ].join("\n");
     setOrder({ text, id });
   }
@@ -391,7 +473,7 @@ export function OrderForm({ cart, setCart }) {
         <div className="grid md:grid-cols-2 gap-8 md:gap-14">
           <div className="space-y-5 min-w-0">
             {cart.length ? (
-              <OrderItems cart={cart} setCart={setCart} />
+              <OrderItems cart={cart} setCart={setCart} pickup={pickup} />
             ) : (
               <p className="text-muted">
                 Pilih produk dan tambahkan ke keranjang sebelum mengirim
@@ -416,16 +498,60 @@ export function OrderForm({ cart, setCart }) {
               <input name="name" className={field} pattern=".*\S.*" required />
             </label>
             <label className="block">
+              Nomor HP
+              <input
+                name="phone"
+                type="tel"
+                autoComplete="tel"
+                placeholder="Contoh 081234567890"
+                className={field}
+                required
+                onChange={({ target }) => {
+                  const number = target.value.replace(/[\s()-]/g, "");
+                  target.setCustomValidity(
+                    !target.value || /^(?:0|\+?62)8\d{8,11}$/.test(number)
+                      ? ""
+                      : "Masukkan nomor HP Indonesia, misalnya 081234567890.",
+                  );
+                }}
+              />
+            </label>
+            <label className="block">
+              Jasa pengiriman
+              <select
+                name="shipping"
+                required
+                value={shipping}
+                onChange={(e) => setShipping(e.target.value)}
+                className={field}
+              >
+                <option value="" disabled>
+                  Pilih jasa pengiriman
+                </option>
+                {[
+                  "Gojek",
+                  "Shopee SPX",
+                  "Grab",
+                  "Paxel",
+                  "Ambil sendiri",
+                  "Lalamove",
+                ].map((service) => (
+                  <option key={service}>{service}</option>
+                ))}
+              </select>
+            </label>
+            <label className={pickup ? "hidden" : "block"}>
               Alamat pengiriman
               <textarea
                 name="address"
+                disabled={pickup}
                 onChange={(e) =>
                   e.target.setCustomValidity(
                     e.target.value.trim() ? "" : "Isi alamat",
                   )
                 }
                 className={field}
-                required
+                required={!pickup}
               />
             </label>
             <label className="block">
@@ -468,7 +594,7 @@ export function OrderForm({ cart, setCart }) {
             className={secondary + " w-full"}
             onClick={() => setOrder(null)}
           >
-            Ubah alamat
+            Ubah data pesanan
           </button>
           <button
             className="text-sm underline"
@@ -476,6 +602,7 @@ export function OrderForm({ cart, setCart }) {
               setCart([]);
               setOrder(null);
               form.current.reset();
+              setShipping("");
             }}
           >
             Mulai pesanan baru
@@ -489,7 +616,7 @@ export function Faq() {
   return [
     [
       "Apakah saya perlu akun untuk memesan?",
-      "Tidak. Pilih varian dan jumlah produk, lalu masukkan ke keranjang. Isi alamat dan kirim ringkasan pesanan melalui WhatsApp.",
+      "Tidak. Pilih varian dan jumlah produk, lalu masukkan ke keranjang. Pilih pengiriman atau ambil sendiri, lalu kirim ringkasan pesanan melalui WhatsApp.",
     ],
     [
       "Wilayah mana yang dilayani?",
@@ -497,16 +624,32 @@ export function Faq() {
     ],
 
     [
+      "Bagaimana cara memilih kurir?",
+      "Di formulir pesanan, pilih Gojek, Shopee SPX, Grab, Paxel, atau Lalamove. Admin akan memastikan jangkauan dan biayanya.",
+    ],
+    [
+      "Apakah pesanan bisa diambil sendiri?",
+      "Bisa. Pilih Ambil sendiri saat mengisi pesanan, lalu sepakati waktu pengambilan di Metland Cikarang dengan admin.",
+    ],
+    [
       "Bagaimana cara membayar?",
       "Setelah stok dan ongkir dikonfirmasi, admin mengirimkan total dan petunjuk pembayaran melalui WhatsApp.",
     ],
-  ].map(([q, a]) => (
-    <details key={q} className="border-b border-slate-200 group">
-      <summary className="flex items-center justify-between gap-4 py-4 cursor-pointer font-semibold text-navy">
+  ].map(([q, a], index) => (
+    <details
+      key={q}
+      open={index === 0}
+      name="faq"
+      className="border-b border-slate-200 group"
+    >
+      <summary className="flex items-center justify-between gap-4 py-5 cursor-pointer font-bold text-navy">
         {q}
-        <ChevronDown className="group-open:rotate-180 shrink-0" />
+        <Plus
+          size={19}
+          className="group-open:rotate-45 shrink-0 transition-transform"
+        />
       </summary>
-      <p className="pb-5 text-body text-sm leading-relaxed">{a}</p>
+      <p className="pb-5 text-body leading-relaxed">{a}</p>
     </details>
   ));
 }

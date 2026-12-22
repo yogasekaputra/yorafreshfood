@@ -22,6 +22,8 @@ export default {
   build: {
     copyPublicDir: false,
     assetsInlineLimit: 0,
-    rollupOptions: { input: ["index.html", "katalog/index.html"] },
+    rollupOptions: {
+      input: ["index.html", "katalog/index.html", "blog/index.html"],
+    },
   },
 };

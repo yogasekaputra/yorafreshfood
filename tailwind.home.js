@@ -1,5 +1,8 @@
 export default {
   content: [
+    "./src/Article.jsx",
+    "./src/Blog.jsx",
+    "./src/ProductInfo.jsx",
     "./src/Benefits.jsx",
     "./src/Carousel.jsx",
     "./src/Home.jsx",

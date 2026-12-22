@@ -16,7 +16,7 @@ const reasons = [
   ],
   [
     "Disimpan pada −18°C",
-    "Kami menyimpan produk beku di freezer hingga waktunya dikemas.",
+    "Kami menyimpan produk beku di freezer hingga waktunya dikemas dan dikirim.",
     <g key="ice">
       <path fill="#5bb5b5" d="M13 29L32 18l36 5v35L48 69l-35-6Z" />
       <path fill="white" d="M13 29l35 5v35l-35-6Z" />
@@ -45,21 +45,23 @@ const reasons = [
 ];
 export function Benefits() {
   return (
-    <section className="bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12">
+      <div className="bg-white rounded-3xl border border-aqua-soft shadow-sm p-5 sm:p-8 lg:p-10">
         <h2 className="text-2xl sm:text-3xl tracking-tight font-extrabold text-navy">
           Kenapa harus Yora Fresh Food?
         </h2>
-        <p className="section-description">
+        <p className="mt-2 mb-6 sm:mb-8 max-w-xl text-muted leading-6">
           Dari pilihan porsi hingga jadwal antar, kami menyesuaikan pesanan
           dengan kebutuhan Anda.
         </p>
-        <ul className="grid lg:grid-cols-3 gap-8">
+        <ul className="grid md:grid-cols-3 gap-4 lg:gap-5">
           {reasons.map(([title, body, art]) => (
-            <li key={title} className="flex gap-4">
+            <li
+              key={title}
+              className="bg-[#f8fafb] rounded-2xl border border-aqua-soft p-4 lg:p-6"
+            >
               <svg
-                className="shrink-0 w-16 sm:w-20"
-                height="80"
+                className="w-14 h-14 p-2.5 rounded-2xl bg-aqua-soft mb-4"
                 viewBox="0 0 80 80"
                 aria-hidden="true"
                 fill="none"
@@ -68,17 +70,13 @@ export function Benefits() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
               >
-                <circle cx="40" cy="41" r="35" fill="#eaf7f6" stroke="none" />
-                <path
-                  stroke="#43a6a8"
-                  d="M11 11h7m-3.5-3.5v7M64 67h7m-3.5-3.5v7"
-                />
-                <circle cx="55" cy="8" r="2" stroke="#ff7958" />
                 {art}
               </svg>
               <div>
-                <h3 className="font-bold text-lg text-navy">{title}</h3>
-                <p className="mt-1 text-sm leading-6 text-body">{body}</p>
+                <h3 className="font-extrabold text-base text-navy">{title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted">
+                  {body}
+                </p>
               </div>
             </li>
           ))}

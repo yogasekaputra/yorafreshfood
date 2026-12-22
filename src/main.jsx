@@ -15,9 +15,16 @@ async function start() {
     ? JSON.parse(initial.textContent)
     : {
         products: await get("catalog"),
-        feedback: catalogPage ? null : await get("testimonials"),
+        feedback: await get("testimonials"),
       };
-  const app = <Page {...props} catalogPage={catalogPage} />;
+  const app = (
+    <Page
+      slug={root.dataset.slug}
+      blogPage={root.dataset.page === "blog"}
+      {...props}
+      catalogPage={catalogPage}
+    />
+  );
   if (initial) hydrateRoot(root, app);
   else createRoot(root).render(app);
 }
